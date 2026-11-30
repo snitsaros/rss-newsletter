@@ -1,10 +1,86 @@
 [
   {
     "position": 1,
-    "title": "Top five magical Marc Marquez MotoGP moments",
-    "link": "https://www.visordown.com/features/top-five-magical-marc-marquez-motogp-moments",
-    "pub_date": "2026-11-29T08:00:00+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-11/gng_1365571_hires.jpg?width=1200",
+    "title": "BSB star Jason O’Halloran makes major announcement for 2027",
+    "link": "https://www.visordown.com/news/bsb-star-jason-ohalloran-makes-major-announcement-2027",
+    "pub_date": "2026-11-30T11:53:10+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-11/site-image-resize-2026-11-30t115827.506.png?width=1200",
+    "score": 45,
+    "score_reasons": [
+      "top-tier keywords x2 (+24)",
+      "has image (+4)",
+      "within 72h (+10)",
+      "within 6h (+5)",
+      "good title length (+2)"
+    ]
+  },
+  {
+    "position": 2,
+    "title": "The Viper V10 might be gone, but is a Marsh V8 project on the cards for Allen Millyard?",
+    "link": "https://www.visordown.com/news/viper-v10-might-be-gone-marsh-v8-project-cards-allen-millyard",
+    "pub_date": "2026-11-30T09:45:09+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-11/photo_1600x900.jpg?width=1200",
+    "score": 38,
+    "score_reasons": [
+      "mid-tier keywords x2 (+14)",
+      "low-tier keywords x1 (+3)",
+      "has image (+4)",
+      "within 72h (+10)",
+      "within 6h (+5)",
+      "good title length (+2)"
+    ]
+  },
+  {
+    "position": 3,
+    "title": "Marc Marquez retirement creates MotoGP headache for Ducati",
+    "link": "https://www.visordown.com/news/marc-marquez-retirement-creates-motogp-headache-ducati",
+    "pub_date": "2026-11-30T10:57:52+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-11/gng_1369033_hires.jpg?width=1200",
+    "score": 33,
+    "score_reasons": [
+      "top-tier keywords x1 (+12)",
+      "has image (+4)",
+      "within 72h (+10)",
+      "within 6h (+5)",
+      "good title length (+2)"
+    ]
+  },
+  {
+    "position": 4,
+    "title": "Brembo reveals new MotoGP brake caliper for 2027",
+    "link": "https://www.visordown.com/news/brembo-reveals-new-motogp-brake-caliper-2027",
+    "pub_date": "2026-11-30T12:11:01+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-11/brembo-gp4-motogp-caliper-01.jpeg?width=1200",
+    "score": 28,
+    "score_reasons": [
+      "mid-tier keywords x1 (+7)",
+      "has image (+4)",
+      "within 72h (+10)",
+      "within 6h (+5)",
+      "good title length (+2)"
+    ]
+  },
+  {
+    "position": 5,
+    "title": "American bike maker Janus Motorcycles halts production as it searches for a buyer",
+    "link": "https://www.visordown.com/news/american-bike-maker-janus-motorcycles-halts-production-it-searches-buyer",
+    "pub_date": "2026-11-30T09:42:58+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2024-09/Janus-Halcyon-450-05.jpg?width=1200",
+    "score": 28,
+    "score_reasons": [
+      "mid-tier keywords x1 (+7)",
+      "has image (+4)",
+      "within 72h (+10)",
+      "within 6h (+5)",
+      "good title length (+2)"
+    ]
+  },
+  {
+    "position": 6,
+    "title": "Isle of Man TT announces new leadership team as Gary Thompson prepares to step down",
+    "link": "https://www.visordown.com/news/isle-man-tt-announces-new-leadership-team-gary-thompson-prepares-step-down",
+    "pub_date": "2026-11-30T14:00:00+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/field/image/0r0a1354.jpg?width=1200",
     "score": 21,
     "score_reasons": [
       "has image (+4)",
@@ -14,7 +90,48 @@
     ]
   },
   {
-    "position": 2,
+    "position": 7,
+    "title": "Road racer takes new approach to life after nearly losing his leg in North West 200 crash",
+    "link": "https://www.visordown.com/news/road-racer-takes-new-approach-life-after-nearly-losing-his-leg-north-west-200-crash",
+    "pub_date": "2026-11-30T13:09:18+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-11/site-image-resize-2026-11-30t131242.540.png?width=1200",
+    "score": 21,
+    "score_reasons": [
+      "has image (+4)",
+      "within 72h (+10)",
+      "within 6h (+5)",
+      "good title length (+2)"
+    ]
+  },
+  {
+    "position": 8,
+    "title": "MotoGP wants riders to do more PR just as Marc Marquez walks away",
+    "link": "https://www.visordown.com/news/motogp-wants-riders-do-more-pr-just-marc-marquez-walks-away",
+    "pub_date": "2026-11-30T11:05:42+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-11/gng_1330088_hires.jpg?width=1200",
+    "score": 21,
+    "score_reasons": [
+      "has image (+4)",
+      "within 72h (+10)",
+      "within 6h (+5)",
+      "good title length (+2)"
+    ]
+  },
+  {
+    "position": 9,
+    "title": "MCL moves to seven-day format for 2027 as new dates confirmed",
+    "link": "https://www.visordown.com/news/mcl-moves-seven-day-format-2027-new-dates-confirmed",
+    "pub_date": "2026-11-30T08:39:54+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-11/mcl-26.jpg?width=1200",
+    "score": 16,
+    "score_reasons": [
+      "has image (+4)",
+      "within 72h (+10)",
+      "good title length (+2)"
+    ]
+  },
+  {
+    "position": 10,
     "title": "Ducati celebrates Pecco Bagnaia’s MotoGP career in red with touching tribute",
     "link": "https://www.visordown.com/news/ducati-celebrates-pecco-bagnaias-motogp-career-red-touching-tribute",
     "pub_date": "2026-11-28T09:30:00+00:00",
@@ -29,54 +146,7 @@
     ]
   },
   {
-    "position": 3,
-    "title": "Triumph reveals brand-new 798cc Moto2 engine with more power, torque and 13,800rpm redline",
-    "link": "https://www.visordown.com/news/triumph-reveals-brand-new-798cc-moto2-engine-more-power-torque-and-13800rpm-redline",
-    "pub_date": "2026-11-27T09:11:38+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-11/_ghh8198.jpg?width=1200",
-    "score": -65,
-    "score_reasons": [
-      "top-tier keywords x1 (+12)",
-      "mid-tier keywords x1 (+7)",
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 4,
-    "title": "New Triumph Street Triple 798 Moto2 Edition gets more power, less weight and £15,525 price tag",
-    "link": "https://www.visordown.com/news/new-triumph-street-triple-798-moto2-edition-gets-more-power-less-weight-and-ps15525-price-tag",
-    "pub_date": "2026-11-27T08:25:22+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-11/street_triple_798_rs_moto2_my27_30401_jp_0.jpg?width=1200",
-    "score": -65,
-    "score_reasons": [
-      "top-tier keywords x1 (+12)",
-      "mid-tier keywords x1 (+7)",
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 5,
-    "title": "Toyota BKE Concept is a folding electric bike that fits in a sports car",
-    "link": "https://www.visordown.com/news/toyota-bke-concept-folding-electric-bike-fits-sports-car",
-    "pub_date": "2026-11-27T13:39:10+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-11/download.jpeg?width=1200",
-    "score": -70,
-    "score_reasons": [
-      "mid-tier keywords x2 (+14)",
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 6,
+    "position": 11,
     "title": "KTM signs 19-year-old British and European champion Lucy Barker",
     "link": "https://www.visordown.com/news/ktm-signs-19-year-old-british-and-european-champion-lucy-barker",
     "pub_date": "2026-11-28T07:30:00+00:00",
@@ -91,98 +161,11 @@
     ]
   },
   {
-    "position": 7,
-    "title": "Ducati's new Desmo450 EDX has already conquered the Baja 1000",
-    "link": "https://www.visordown.com/news/ducatis-new-desmo450-edx-has-already-conquered-baja-1000",
-    "pub_date": "2026-11-27T11:35:14+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-11/2026-11-17-news-baja1000-editorial-image-wide-1330x768.jpg?width=1200",
-    "score": -72,
-    "score_reasons": [
-      "top-tier keywords x1 (+12)",
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 8,
-    "title": "Maverick Vinales reveals KTM MotoGP investment during financial crisis",
-    "link": "https://www.visordown.com/news/maverick-vinales-reveals-ktm-motogp-investment-during-financial-crisis",
-    "pub_date": "2026-11-27T11:11:52+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-11/gng_1322231_hires.jpg?width=1200",
-    "score": -72,
-    "score_reasons": [
-      "top-tier keywords x1 (+12)",
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 9,
-    "title": "Valencia MotoGP circuit replaces Valentino Rossi tribute with new Marc Marquez-era display",
-    "link": "https://www.visordown.com/news/valencia-motogp-circuit-replaces-valentino-rossi-tribute-new-marc-marquez-era-display",
-    "pub_date": "2026-11-27T09:25:08+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-11/gng_960477_hires.jpeg?width=1200",
-    "score": -77,
-    "score_reasons": [
-      "mid-tier keywords x1 (+7)",
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 10,
-    "title": "Marc Marquez pinpoints the moment MotoGP retirement decision was made",
-    "link": "https://www.visordown.com/news/marc-marquez-pinpoints-moment-motogp-retirement-decision-was-made",
-    "pub_date": "2026-11-27T14:47:55+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-11/gng_1366196_hires.jpg?width=1200",
-    "score": -84,
-    "score_reasons": [
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 11,
-    "title": "Brembo-backed BYBRE turns to Ai digital character Bree as it targets younger riders",
-    "link": "https://www.visordown.com/news/brembo-backed-bybre-turns-ai-digital-character-bree-it-targets-younger-riders",
-    "pub_date": "2026-11-27T10:00:44+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-11/frenos-bybre-3.jpeg?width=1200",
-    "score": -84,
-    "score_reasons": [
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
     "position": 12,
-    "title": "Marc Marquez announces shock retirement from MotoGP",
-    "link": "https://www.visordown.com/news/marc-marquez-announces-shock-retirement-motogp",
-    "pub_date": "2026-11-27T09:57:44+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-11/gng_1365673_hires.jpg?width=1200",
-    "score": -84,
-    "score_reasons": [
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 13,
-    "title": "Toad talks: Will soaring fuel prices push more people to switch to motorcycles?",
-    "link": "https://www.visordown.com/features/toad-talks-will-soaring-fuel-prices-push-more-people-switch-motorcycles",
-    "pub_date": "2026-11-26T14:27:56+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-02/motorcycle-refill-at-petrol-station-1600x900.jpg?width=1200",
+    "title": "Top five magical Marc Marquez MotoGP moments",
+    "link": "https://www.visordown.com/features/top-five-magical-marc-marquez-motogp-moments",
+    "pub_date": "2026-11-29T08:00:00+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-11/gng_1365571_hires.jpg?width=1200",
     "score": -84,
     "score_reasons": [
       "has image (+4)",

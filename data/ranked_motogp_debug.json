@@ -1,13 +1,13 @@
 [
   {
     "position": 1,
-    "title": "850cc MotoGP era will bring “better fights”, “double” the pace drop",
-    "link": "https://www.crash.net/motogp/news/1112244/1/850cc-motogp-era-will-bring-better-fights-double-pace-drop",
-    "pub_date": "2026-12-07T12:25:43+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369319_hires_1600x900.jpg?width=1200",
-    "score": 35,
+    "title": "Fabio Quartararo and Honda: MotoGP’s “two sleeping giants” awaken?",
+    "link": "https://www.crash.net/motogp/news/1112273/1/fabio-quartararo-and-honda-motogps-two-sleeping-giants-awaken",
+    "pub_date": "2026-12-08T15:00:01+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369734_hires_1600x900.jpg?width=1200",
+    "score": 57,
     "score_reasons": [
-      "mid-tier keywords x2 (+14)",
+      "top-tier keywords x3 (+36)",
       "has image (+4)",
       "within 18h (+10)",
       "within 6h (+5)",
@@ -16,13 +16,13 @@
   },
   {
     "position": 2,
-    "title": "Valentino Rossi attacks Marc Marquez, Agostini in explosive new interview",
-    "link": "https://www.crash.net/motogp/news/1112249/1/valentino-rossi-attacks-marc-marquez-agostini-explosive-new-interview",
-    "pub_date": "2026-12-07T15:12:16+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-11/gng_1365057_hires.jpg?width=1200",
-    "score": 33,
+    "title": "Aprilia: Pecco Bagnaia's smile meant a lot, team pledges “25 hours per day”",
+    "link": "https://www.crash.net/motogp/news/1112261/1/aprilia-pecco-bagnaias-smile-meant-lot-team-pledges-25-hours-day",
+    "pub_date": "2026-12-08T10:25:30+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369687_hires_1600x900.jpg?width=1200",
+    "score": 57,
     "score_reasons": [
-      "top-tier keywords x1 (+12)",
+      "top-tier keywords x3 (+36)",
       "has image (+4)",
       "within 18h (+10)",
       "within 6h (+5)",
@@ -31,10 +31,10 @@
   },
   {
     "position": 3,
-    "title": "Marc Marquez’s mother calls him “a nutcase”, is “less nervous watching Alex”",
-    "link": "https://www.crash.net/motogp/news/1112239/1/marc-marquezs-mother-calls-him-nutcase-less-nervous-watching-alex",
-    "pub_date": "2026-12-07T11:30:08+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1365141_hires.jpg?width=1200",
+    "title": "Alex Rins: Yamaha MotoGP years “really bad” but “I never gave up”",
+    "link": "https://www.crash.net/motogp/news/1112268/1/alex-rins-yamaha-motogp-years-really-bad-i-never-gave",
+    "pub_date": "2026-12-08T11:45:30+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1368106_hires_1600x900.jpg?width=1200",
     "score": 33,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
@@ -46,70 +46,72 @@
   },
   {
     "position": 4,
-    "title": "Yamaha reveals why its 2026 MotoGP bike was so slow",
-    "link": "https://www.crash.net/motogp/news/1112232/1/yamaha-reveals-why-its-2026-motogp-bike-was-so-slow",
-    "pub_date": "2026-12-07T09:38:49+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1366574_hires.jpg?width=1200",
-    "score": 33,
+    "title": "Valentino Rossi’s latest outburst represents Marc Marquez’s final victory in their rivalry",
+    "link": "https://www.crash.net/motogp/feature/1112256/1/valentino-rossis-latest-outburst-represents-marc-marquezs-final-victory",
+    "pub_date": "2026-12-07T16:50:40+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1305377_hires.jpg?width=1200",
+    "score": -2,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
       "has image (+4)",
-      "within 18h (+10)",
-      "within 6h (+5)",
+      "between 18-24h (-20)",
       "good title length (+2)"
     ]
   },
   {
     "position": 5,
-    "title": "Brad Binder bids farewell to MotoGP: “It's been one hell of an adventure”",
-    "link": "https://www.crash.net/motogp/news/1112247/1/brad-binder-bids-farewell-motogp-its-been-one-hell-adventure",
-    "pub_date": "2026-12-07T14:17:43+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1365843_hires_1600x900.jpg?width=1200",
-    "score": 21,
+    "title": "850cc MotoGP era will bring “better fights”, “double” the pace drop",
+    "link": "https://www.crash.net/motogp/news/1112244/1/850cc-motogp-era-will-bring-better-fights-double-pace-drop",
+    "pub_date": "2026-12-07T12:25:43+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369319_hires_1600x900.jpg?width=1200",
+    "score": -180,
     "score_reasons": [
+      "mid-tier keywords x2 (+14)",
       "has image (+4)",
-      "within 18h (+10)",
-      "within 6h (+5)",
-      "good title length (+2)"
+      "older than 24h (-100)",
+      "good title length (+2)",
+      "previously used URL (-100)"
     ]
   },
   {
     "position": 6,
-    "title": "MotoGP pushing to introduce F1-style cost cap",
-    "link": "https://www.crash.net/motogp/news/1112245/1/motogp-pushing-introduce-f1-style-cost-cap",
-    "pub_date": "2026-12-07T12:33:10+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369858_hires.jpg?width=1200",
-    "score": 21,
-    "score_reasons": [
-      "has image (+4)",
-      "within 18h (+10)",
-      "within 6h (+5)",
-      "good title length (+2)"
-    ]
-  },
-  {
-    "position": 7,
-    "title": "Why Honda’s MotoGP Valencia test pace wasn’t a surprise",
-    "link": "https://www.crash.net/motogp/news/1112155/1/why-hondas-motogp-valencia-test-pace-wasnt-surprise",
-    "pub_date": "2026-12-06T13:34:23+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369521_hires.jpg?width=1200",
-    "score": -82,
+    "title": "Valentino Rossi attacks Marc Marquez, Agostini in explosive new interview",
+    "link": "https://www.crash.net/motogp/news/1112249/1/valentino-rossi-attacks-marc-marquez-agostini-explosive-new-interview",
+    "pub_date": "2026-12-07T15:12:16+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-11/gng_1365057_hires.jpg?width=1200",
+    "score": -182,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
       "has image (+4)",
       "older than 24h (-100)",
-      "good title length (+2)"
+      "good title length (+2)",
+      "previously used URL (-100)"
+    ]
+  },
+  {
+    "position": 7,
+    "title": "Marc Marquez’s mother calls him “a nutcase”, is “less nervous watching Alex”",
+    "link": "https://www.crash.net/motogp/news/1112239/1/marc-marquezs-mother-calls-him-nutcase-less-nervous-watching-alex",
+    "pub_date": "2026-12-07T11:30:08+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1365141_hires.jpg?width=1200",
+    "score": -182,
+    "score_reasons": [
+      "top-tier keywords x1 (+12)",
+      "has image (+4)",
+      "older than 24h (-100)",
+      "good title length (+2)",
+      "previously used URL (-100)"
     ]
   },
   {
     "position": 8,
-    "title": "Marc Marquez explains why he kept MotoGP retirement decision secret from Ducati",
-    "link": "https://www.crash.net/motogp/news/1112104/1/marc-marquez-explains-why-he-kept-motogp-retirement-decision-secret-ducati",
-    "pub_date": "2026-12-06T10:07:53+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-11/gng_1365149_hires.jpg?width=1200",
-    "score": -170,
+    "title": "Yamaha reveals why its 2026 MotoGP bike was so slow",
+    "link": "https://www.crash.net/motogp/news/1112232/1/yamaha-reveals-why-its-2026-motogp-bike-was-so-slow",
+    "pub_date": "2026-12-07T09:38:49+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1366574_hires.jpg?width=1200",
+    "score": -182,
     "score_reasons": [
-      "top-tier keywords x2 (+24)",
+      "top-tier keywords x1 (+12)",
       "has image (+4)",
       "older than 24h (-100)",
       "good title length (+2)",
@@ -118,13 +120,26 @@
   },
   {
     "position": 9,
-    "title": "MotoGP hopeful in “advanced discussions” with Trackhouse amid Ducati dilemma",
-    "link": "https://www.crash.net/motogp/news/1112102/1/motogp-hopeful-advanced-discussions-trackhouse-amid-ducati-dilemma",
-    "pub_date": "2026-12-06T09:28:51+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1368685_hires.jpg?width=1200",
-    "score": -182,
+    "title": "Brad Binder bids farewell to MotoGP: “It's been one hell of an adventure”",
+    "link": "https://www.crash.net/motogp/news/1112247/1/brad-binder-bids-farewell-motogp-its-been-one-hell-adventure",
+    "pub_date": "2026-12-07T14:17:43+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1365843_hires_1600x900.jpg?width=1200",
+    "score": -194,
     "score_reasons": [
-      "top-tier keywords x1 (+12)",
+      "has image (+4)",
+      "older than 24h (-100)",
+      "good title length (+2)",
+      "previously used URL (-100)"
+    ]
+  },
+  {
+    "position": 10,
+    "title": "MotoGP pushing to introduce F1-style cost cap",
+    "link": "https://www.crash.net/motogp/news/1112245/1/motogp-pushing-introduce-f1-style-cost-cap",
+    "pub_date": "2026-12-07T12:33:10+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369858_hires.jpg?width=1200",
+    "score": -194,
+    "score_reasons": [
       "has image (+4)",
       "older than 24h (-100)",
       "good title length (+2)",

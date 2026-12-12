@@ -1,30 +1,28 @@
 [
   {
     "position": 1,
-    "title": "Manuel Gonzalez confirms MotoGP contract clause: “There's nothing stopping me”",
-    "link": "https://www.crash.net/motogp/news/1112332/1/manuel-gonzalez-confirms-motogp-contract-clause-theres-nothing-stopping-me",
-    "pub_date": "2026-12-11T09:30:54+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1368667_hires_1600x900.jpg?width=1200",
-    "score": 38,
+    "title": "Yamaha star beats pre-race favourite to win Valentino Rossi’s 100km of Champions",
+    "link": "https://www.crash.net/motogp/news/1112368/1/yamaha-star-beats-pre-race-favourite-win-valentino-rossis-100km-champions",
+    "pub_date": "2026-12-12T16:34:30+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-10/gng_1355470_hires_1600x900.jpg?width=1200",
+    "score": 33,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
-      "mid-tier keywords x1 (+7)",
-      "low-tier keywords x1 (+3)",
       "has image (+4)",
       "within 18h (+10)",
+      "within 6h (+5)",
       "good title length (+2)"
     ]
   },
   {
     "position": 2,
-    "title": "Yamaha reflects on “very tough” V4 MotoGP season: “We had lost all the data”",
-    "link": "https://www.crash.net/motogp/news/1112339/1/yamaha-reflects-very-tough-v4-motogp-season-we-had-lost-all-data",
-    "pub_date": "2026-12-11T11:51:20+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1363337_hires_1600x900.jpg?width=1200",
-    "score": 31,
+    "title": "Marc Marquez “paid a heavy price” for “eternal” MotoGP legacy",
+    "link": "https://www.crash.net/motogp/news/1112364/1/marc-marquez-paid-heavy-price-eternal-motogp-legacy",
+    "pub_date": "2026-12-12T10:18:35+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1365664_hires.jpg?width=1200",
+    "score": 28,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
-      "low-tier keywords x1 (+3)",
       "has image (+4)",
       "within 18h (+10)",
       "good title length (+2)"
@@ -32,13 +30,12 @@
   },
   {
     "position": 3,
-    "title": "MotoGP announces major schedule change for 2027",
-    "link": "https://www.crash.net/motogp/news/1112336/1/motogp-announces-major-schedule-change-2027",
-    "pub_date": "2026-12-11T10:26:20+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1364180_hires.jpg?width=1200",
-    "score": 30,
+    "title": "Valentino Rossi picks his 2027 MotoGP title contenders",
+    "link": "https://www.crash.net/motogp/news/1112363/1/valentino-rossi-picks-his-2027-motogp-title-contenders",
+    "pub_date": "2026-12-12T09:40:41+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1313435_hires.jpg?width=1200",
+    "score": 16,
     "score_reasons": [
-      "mid-tier keywords x2 (+14)",
       "has image (+4)",
       "within 18h (+10)",
       "good title length (+2)"
@@ -46,66 +43,73 @@
   },
   {
     "position": 4,
-    "title": "Raul Fernandez social media change fuels speculation over Ducati MotoGP move",
-    "link": "https://www.crash.net/motogp/news/1112346/1/raul-fernandez-social-media-change-fuels-speculation-over-ducati-motogp-move",
-    "pub_date": "2026-12-11T14:29:22+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-11/gng_1365350_hires.jpg?width=1200",
-    "score": 28,
+    "title": "Manuel Gonzalez confirms MotoGP contract clause: “There's nothing stopping me”",
+    "link": "https://www.crash.net/motogp/news/1112332/1/manuel-gonzalez-confirms-motogp-contract-clause-theres-nothing-stopping-me",
+    "pub_date": "2026-12-11T09:30:54+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1368667_hires_1600x900.jpg?width=1200",
+    "score": -172,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
+      "mid-tier keywords x1 (+7)",
+      "low-tier keywords x1 (+3)",
       "has image (+4)",
-      "within 18h (+10)",
-      "good title length (+2)"
+      "older than 24h (-100)",
+      "good title length (+2)",
+      "previously used URL (-100)"
     ]
   },
   {
     "position": 5,
-    "title": "Ducati WorldSBK star Iker Lecuona announces winter surgery plans",
-    "link": "https://www.crash.net/wsbk/news/1112341/1/ducati-worldsbk-star-iker-lecuona-announces-winter-surgery-plans",
-    "pub_date": "2026-12-11T11:57:36+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1370322_hires.jpg?width=1200",
-    "score": 28,
+    "title": "Yamaha reflects on “very tough” V4 MotoGP season: “We had lost all the data”",
+    "link": "https://www.crash.net/motogp/news/1112339/1/yamaha-reflects-very-tough-v4-motogp-season-we-had-lost-all-data",
+    "pub_date": "2026-12-11T11:51:20+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1363337_hires_1600x900.jpg?width=1200",
+    "score": -179,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
+      "low-tier keywords x1 (+3)",
       "has image (+4)",
-      "within 18h (+10)",
-      "good title length (+2)"
+      "older than 24h (-100)",
+      "good title length (+2)",
+      "previously used URL (-100)"
     ]
   },
   {
     "position": 6,
-    "title": "Franco Morbidelli brands Ducati Panigale “a racing bike” after first WorldSBK test",
-    "link": "https://www.crash.net/wsbk/news/1112335/1/franco-morbidelli-brands-ducati-panigale-racing-bike-after-first-worldsbk-test",
-    "pub_date": "2026-12-11T10:11:35+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369952_hires.jpg?width=1200",
-    "score": 28,
+    "title": "MotoGP announces major schedule change for 2027",
+    "link": "https://www.crash.net/motogp/news/1112336/1/motogp-announces-major-schedule-change-2027",
+    "pub_date": "2026-12-11T10:26:20+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1364180_hires.jpg?width=1200",
+    "score": -180,
     "score_reasons": [
-      "top-tier keywords x1 (+12)",
+      "mid-tier keywords x2 (+14)",
       "has image (+4)",
-      "within 18h (+10)",
-      "good title length (+2)"
+      "older than 24h (-100)",
+      "good title length (+2)",
+      "previously used URL (-100)"
     ]
   },
   {
     "position": 7,
-    "title": "Jack Miller says 2027 WorldSBK debut predictions “too soon” to make",
-    "link": "https://www.crash.net/wsbk/news/1112334/1/jack-miller-says-2027-worldsbk-debut-predictions-too-soon-make",
-    "pub_date": "2026-12-11T09:38:12+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1370328_hires.jpg?width=1200",
-    "score": 28,
+    "title": "Raul Fernandez social media change fuels speculation over Ducati MotoGP move",
+    "link": "https://www.crash.net/motogp/news/1112346/1/raul-fernandez-social-media-change-fuels-speculation-over-ducati-motogp-move",
+    "pub_date": "2026-12-11T14:29:22+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-11/gng_1365350_hires.jpg?width=1200",
+    "score": -182,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
       "has image (+4)",
-      "within 18h (+10)",
-      "good title length (+2)"
+      "older than 24h (-100)",
+      "good title length (+2)",
+      "previously used URL (-100)"
     ]
   },
   {
     "position": 8,
-    "title": "WorldSBK Valencia test: Full Day 2 results as Ducati leads BMW",
-    "link": "https://www.crash.net/wsbk/news/1112327/1/worldsbk-valencia-test-full-day-2-results-ducati-leads-bmw",
-    "pub_date": "2026-12-10T16:14:31+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1370291_hires.jpg?width=1200",
+    "title": "Ducati WorldSBK star Iker Lecuona announces winter surgery plans",
+    "link": "https://www.crash.net/wsbk/news/1112341/1/ducati-worldsbk-star-iker-lecuona-announces-winter-surgery-plans",
+    "pub_date": "2026-12-11T11:57:36+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1370322_hires.jpg?width=1200",
     "score": -182,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
@@ -117,10 +121,10 @@
   },
   {
     "position": 9,
-    "title": "Aleix Espargaro recalls “impossible” Marc Marquez MotoGP moment at Phillip Island",
-    "link": "https://www.crash.net/motogp/news/1112315/1/aleix-espargaro-recalls-impossible-marc-marquez-motogp-moment-phillip-island",
-    "pub_date": "2026-12-10T12:27:56+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_530226_hires.jpg?width=1200",
+    "title": "Franco Morbidelli brands Ducati Panigale “a racing bike” after first WorldSBK test",
+    "link": "https://www.crash.net/wsbk/news/1112335/1/franco-morbidelli-brands-ducati-panigale-racing-bike-after-first-worldsbk-test",
+    "pub_date": "2026-12-11T10:11:35+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369952_hires.jpg?width=1200",
     "score": -182,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
@@ -132,86 +136,13 @@
   },
   {
     "position": 10,
-    "title": "Franco Morbidelli compares Ducati MotoGP bike to Panigale after debut WorldSBK test",
-    "link": "https://www.crash.net/wsbk/news/1112314/1/franco-morbidelli-compares-ducati-motogp-bike-panigale-after-debut-worldsbk",
-    "pub_date": "2026-12-10T12:14:44+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1370001_hires.jpg?width=1200",
+    "title": "Jack Miller says 2027 WorldSBK debut predictions “too soon” to make",
+    "link": "https://www.crash.net/wsbk/news/1112334/1/jack-miller-says-2027-worldsbk-debut-predictions-too-soon-make",
+    "pub_date": "2026-12-11T09:38:12+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1370328_hires.jpg?width=1200",
     "score": -182,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
-      "has image (+4)",
-      "older than 24h (-100)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 11,
-    "title": "Honda MotoGP results fell short despite “better” 2026 RC213V",
-    "link": "https://www.crash.net/motogp/news/1112312/1/honda-motogp-results-fell-short-despite-better-2026-rc213v",
-    "pub_date": "2026-12-10T11:55:56+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1293724_hires_1600x900.jpg?width=1200",
-    "score": -182,
-    "score_reasons": [
-      "top-tier keywords x1 (+12)",
-      "has image (+4)",
-      "older than 24h (-100)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 12,
-    "title": "Jack Miller makes surprise admission about debut WorldSBK test",
-    "link": "https://www.crash.net/wsbk/news/1112305/1/jack-miller-makes-surprise-admission-about-debut-worldsbk-test",
-    "pub_date": "2026-12-10T09:07:07+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369964_hires.jpg?width=1200",
-    "score": -182,
-    "score_reasons": [
-      "top-tier keywords x1 (+12)",
-      "has image (+4)",
-      "older than 24h (-100)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 13,
-    "title": "Indian manufacturer enters MotoGP paddock with Moto2 team for 2027",
-    "link": "https://www.crash.net/motogp/news/1112329/1/indian-manufacturer-enters-motogp-paddock-moto2-team-2027",
-    "pub_date": "2026-12-10T16:44:05+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/tvs-bike.jpeg?width=1200",
-    "score": -191,
-    "score_reasons": [
-      "low-tier keywords x1 (+3)",
-      "has image (+4)",
-      "older than 24h (-100)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 14,
-    "title": "Valentino Rossi reveals star-studded 2026 100km of Champions entry list",
-    "link": "https://www.crash.net/motogp/news/1112317/1/valentino-rossi-reveals-star-studded-2026-100km-champions-entry-list",
-    "pub_date": "2026-12-10T13:16:36+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-09/gng_1326837_hires.jpg?width=1200",
-    "score": -194,
-    "score_reasons": [
-      "has image (+4)",
-      "older than 24h (-100)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 15,
-    "title": "MotoGP legend Valentino Rossi linked to US racing series debut in 2027",
-    "link": "https://www.crash.net/motogp/news/1112311/1/motogp-legend-valentino-rossi-linked-us-racing-series-debut-2027",
-    "pub_date": "2026-12-10T11:45:07+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-07/gng_1263517_hires.jpg?width=1200",
-    "score": -194,
-    "score_reasons": [
       "has image (+4)",
       "older than 24h (-100)",
       "good title length (+2)",

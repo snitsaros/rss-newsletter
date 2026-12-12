@@ -7,8 +7,28 @@
     <language>en-gb</language>
     <atom:link rel="self" href="https://snitsaros.github.io/rss-newsletter/ranked_visordown_feed.xml" />
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 11 Dec 2026 20:49:05 +0000</lastBuildDate>
-    <pubDate>Fri, 11 Dec 2026 12:04:18 +0000</pubDate>
+    <lastBuildDate>Sat, 12 Dec 2026 19:37:14 +0000</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 16:42:22 +0000</pubDate>
+    <item>
+      <title>Aprilia returns to BSB with factory-backed team led by Scott Redding</title>
+      <link>https://www.visordown.com/news/aprilia-returns-bsb-factory-backed-team-led-scott-redding</link>
+      <description>Former MotoGP racer Scott Redding will spearhead Aprilia&#x27;s return to the British Superbike Championship in 2027, with PBM and MET Racing joining forces to launch a factory-supported two-rider team.</description>
+      <category>BSB</category>
+      <enclosure url="https://www.visordown.com/sites/default/files/2026-12/screenshot-2026-12-12-at-16.42.17.png?width=1200" type="image/png" />
+      <guid isPermaLink="true">https://www.visordown.com/news/aprilia-returns-bsb-factory-backed-team-led-scott-redding</guid>
+      <pubDate>Sat, 12 Dec 2026 16:42:22 +0000</pubDate>
+      <source url="https://www.visordown.com/rss">Visordown</source>
+    </item>
+    <item>
+      <title>Ducati’s Marc Marquez MotoGP replacement could cost the company €5m</title>
+      <link>https://www.visordown.com/news/ducatis-marc-marquez-motogp-replacement-could-cost-company-eu5m</link>
+      <description>Reports suggest Ducati could be willing to spend €5m to replace eight-time MotoGP world champion Marc Marquez.</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.visordown.com/sites/default/files/2026-12/gng_1369301_hires-1.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.visordown.com/news/ducatis-marc-marquez-motogp-replacement-could-cost-company-eu5m</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+      <source url="https://www.visordown.com/rss">Visordown</source>
+    </item>
     <item>
       <title>LiveWire files for bankruptcy as Harley-Davidson steps in with $9m</title>
       <link>https://www.visordown.com/news/livewire-files-bankruptcy-harley-davidson-steps-9m</link>
@@ -17,36 +37,6 @@
       <enclosure url="https://www.visordown.com/sites/default/files/2025-09/livewire-logo.jpg?width=1200" type="image/jpeg" />
       <guid isPermaLink="true">https://www.visordown.com/news/livewire-files-bankruptcy-harley-davidson-steps-9m</guid>
       <pubDate>Fri, 11 Dec 2026 08:45:25 +0000</pubDate>
-      <source url="https://www.visordown.com/rss">Visordown</source>
-    </item>
-    <item>
-      <title>Motorcycles of Manchester files for bankruptcy following dispute with Yamaha</title>
-      <link>https://www.visordown.com/news/motorcycles-manchester-files-bankruptcy-following-dispute-yamaha</link>
-      <description>The US dealer, Motorcycles of Manchester, not to be confused with Manchester Motorcycles in the UK, has filed for bankruptcy.</description>
-      <category>General</category>
-      <enclosure url="https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-11t092229.971.png?width=1200" type="image/png" />
-      <guid isPermaLink="true">https://www.visordown.com/news/motorcycles-manchester-files-bankruptcy-following-dispute-yamaha</guid>
-      <pubDate>Fri, 11 Dec 2026 09:42:25 +0000</pubDate>
-      <source url="https://www.visordown.com/rss">Visordown</source>
-    </item>
-    <item>
-      <title>MTT 420GT superbike with a Rolls-Royce M250 helicopter’s jet engine goes up for sale</title>
-      <link>https://www.visordown.com/news/mtt-420gt-superbike-rolls-royce-m250-helicopters-jet-engine-goes-sale</link>
-      <description>A 2025 MTT 420GT 25th Anniversary Edition superbike, featuring a gas turbine engine from Rolls-Royce, has just 24 miles on the clock and is available to buy.</description>
-      <category>General</category>
-      <enclosure url="https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-11t111356.809.png?width=1200" type="image/png" />
-      <guid isPermaLink="true">https://www.visordown.com/news/mtt-420gt-superbike-rolls-royce-m250-helicopters-jet-engine-goes-sale</guid>
-      <pubDate>Fri, 11 Dec 2026 11:10:22 +0000</pubDate>
-      <source url="https://www.visordown.com/rss">Visordown</source>
-    </item>
-    <item>
-      <title>MotoGP announces big changes to 2027 schedule</title>
-      <link>https://www.visordown.com/news/motogp-announces-big-changes-2027-schedule</link>
-      <description>MotoGP sprints and Grand Prix’ have been given later start times as part of a major schedule change for 2027.</description>
-      <category>MotoGP</category>
-      <enclosure url="https://www.visordown.com/sites/default/files/2026-12/gng_1364652_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.visordown.com/news/motogp-announces-big-changes-2027-schedule</guid>
-      <pubDate>Fri, 11 Dec 2026 12:04:18 +0000</pubDate>
       <source url="https://www.visordown.com/rss">Visordown</source>
     </item>
     <item>
@@ -60,19 +50,9 @@
       <source url="https://www.visordown.com/rss">Visordown</source>
     </item>
     <item>
-      <title>Honda CBR1000RR and Ducati Panigale V2: Isle of Man TT star’s 2027 bikes confirmed</title>
-      <link>https://www.visordown.com/news/honda-cbr1000rr-and-ducati-panigale-v2-isle-man-tt-stars-2027-bikes-confirmed</link>
-      <description>Isle of Man TT podium finisher and Classic TT race winner, Rob Hodson, has…</description>
-      <category>Road Racing</category>
-      <enclosure url="https://www.visordown.com/sites/default/files/2026-12/15-dsc05061-jpg.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.visordown.com/news/honda-cbr1000rr-and-ducati-panigale-v2-isle-man-tt-stars-2027-bikes-confirmed</guid>
-      <pubDate>Wed, 09 Dec 2026 07:30:00 +0000</pubDate>
-      <source url="https://www.visordown.com/rss">Visordown</source>
-    </item>
-    <item>
       <title>Customer takes ownership of the UK’s only Indian Motorcycle Chief Vintage Sturgis</title>
       <link>https://www.visordown.com/news/customer-takes-ownership-uks-only-indian-motorcycle-chief-vintage-sturgis</link>
-      <description>One of just 125 limited-edition models worldwide, and the only one made available for…</description>
+      <description>One of just 125 limited-edition models worldwide, and the only one made available for the UK, the new Indian Motorcycle Chief Vintage Sturgis has officially been presented to its owner.</description>
       <category>General</category>
       <enclosure url="https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-10t151446.480.png?width=1200" type="image/png" />
       <guid isPermaLink="true">https://www.visordown.com/news/customer-takes-ownership-uks-only-indian-motorcycle-chief-vintage-sturgis</guid>
@@ -100,13 +80,23 @@
       <source url="https://www.visordown.com/rss">Visordown</source>
     </item>
     <item>
-      <title>Harley-Davidson brings key KOTB partner to Bagger World Cup for 2027</title>
-      <link>https://www.visordown.com/news/harley-davidson-brings-key-kotb-partner-bagger-world-cup-2027</link>
-      <description>Harley-Davidson is bringing its collaboration with Dynojet in American racing over to Europe as…</description>
+      <title>Motorcycles of Manchester files for bankruptcy following dispute with Yamaha</title>
+      <link>https://www.visordown.com/news/motorcycles-manchester-files-bankruptcy-following-dispute-yamaha</link>
+      <description>The US dealer, Motorcycles of Manchester, not to be confused with Manchester Motorcycles in…</description>
       <category>General</category>
-      <enclosure url="https://www.visordown.com/sites/default/files/2026-12/01_dynojet-x-harley-davidson.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.visordown.com/news/harley-davidson-brings-key-kotb-partner-bagger-world-cup-2027</guid>
-      <pubDate>Wed, 09 Dec 2026 07:01:20 +0000</pubDate>
+      <enclosure url="https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-11t092229.971.png?width=1200" type="image/png" />
+      <guid isPermaLink="true">https://www.visordown.com/news/motorcycles-manchester-files-bankruptcy-following-dispute-yamaha</guid>
+      <pubDate>Fri, 11 Dec 2026 09:42:25 +0000</pubDate>
+      <source url="https://www.visordown.com/rss">Visordown</source>
+    </item>
+    <item>
+      <title>MTT 420GT superbike with a Rolls-Royce M250 helicopter’s jet engine goes up for sale</title>
+      <link>https://www.visordown.com/news/mtt-420gt-superbike-rolls-royce-m250-helicopters-jet-engine-goes-sale</link>
+      <description>A 2025 MTT 420GT 25th Anniversary Edition superbike, featuring a gas turbine engine from…</description>
+      <category>General</category>
+      <enclosure url="https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-11t111356.809.png?width=1200" type="image/png" />
+      <guid isPermaLink="true">https://www.visordown.com/news/mtt-420gt-superbike-rolls-royce-m250-helicopters-jet-engine-goes-sale</guid>
+      <pubDate>Fri, 11 Dec 2026 11:10:22 +0000</pubDate>
       <source url="https://www.visordown.com/rss">Visordown</source>
     </item>
     <item>
@@ -127,6 +117,16 @@
       <enclosure url="https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-10t105856.717.png?width=1200" type="image/png" />
       <guid isPermaLink="true">https://www.visordown.com/news/iran-finally-let-women-obtain-motorcycle-license-engine-limits-will-apply</guid>
       <pubDate>Thu, 10 Dec 2026 10:52:55 +0000</pubDate>
+      <source url="https://www.visordown.com/rss">Visordown</source>
+    </item>
+    <item>
+      <title>MotoGP announces big changes to 2027 schedule</title>
+      <link>https://www.visordown.com/news/motogp-announces-big-changes-2027-schedule</link>
+      <description>MotoGP sprints and Grand Prix’ have been given later start times as part of…</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.visordown.com/sites/default/files/2026-12/gng_1364652_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.visordown.com/news/motogp-announces-big-changes-2027-schedule</guid>
+      <pubDate>Fri, 11 Dec 2026 12:04:18 +0000</pubDate>
       <source url="https://www.visordown.com/rss">Visordown</source>
     </item>
     <item>
@@ -157,16 +157,6 @@
       <enclosure url="https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-10t135214.498.png?width=1200" type="image/png" />
       <guid isPermaLink="true">https://www.visordown.com/news/iconic-race-track-england-takes-north-yorkshire-council-court-over-access-road</guid>
       <pubDate>Thu, 10 Dec 2026 13:49:15 +0000</pubDate>
-      <source url="https://www.visordown.com/rss">Visordown</source>
-    </item>
-    <item>
-      <title>Christian Iddon: “I&#x27;m desperate to keep racing” after losing BSB ride for 2027</title>
-      <link>https://www.visordown.com/features/christian-iddon-im-desperate-keep-racing-after-losing-bsb-ride-2027</link>
-      <description>Christian Iddon opens up about losing his BSB ride for 2027, his search for…</description>
-      <category>Interviews</category>
-      <enclosure url="https://www.visordown.com/sites/default/files/2026-12/ih_bsb_2026_cadwell-park_1979.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.visordown.com/features/christian-iddon-im-desperate-keep-racing-after-losing-bsb-ride-2027</guid>
-      <pubDate>Wed, 09 Dec 2026 07:00:00 +0000</pubDate>
       <source url="https://www.visordown.com/rss">Visordown</source>
     </item>
   </channel>

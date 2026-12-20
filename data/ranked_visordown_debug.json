@@ -1,80 +1,6 @@
 [
   {
     "position": 1,
-    "title": "Aprilia’s newest limited-edition RSV4 is officially available to order",
-    "link": "https://www.visordown.com/news/aprilias-newest-limited-edition-rsv4-officially-available-buy",
-    "pub_date": "2026-12-19T07:30:00+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-12/04-aprilia-rsv4-obscure-spe.jpg?width=1200",
-    "score": 40,
-    "score_reasons": [
-      "top-tier keywords x1 (+12)",
-      "mid-tier keywords x1 (+7)",
-      "has image (+4)",
-      "within 72h (+10)",
-      "within 6h (+5)",
-      "good title length (+2)"
-    ]
-  },
-  {
-    "position": 2,
-    "title": "Norton V8 restored by Allen Millyard set for land speed record attempt featuring Henry Cole",
-    "link": "https://www.visordown.com/news/norton-v8-restored-allen-millyard-set-land-speed-record-attempt-featuring-henry-cole",
-    "pub_date": "2026-12-18T13:48:10+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-18t134752.321.png?width=1200",
-    "score": 35,
-    "score_reasons": [
-      "top-tier keywords x1 (+12)",
-      "mid-tier keywords x1 (+7)",
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)"
-    ]
-  },
-  {
-    "position": 3,
-    "title": "Storm Stacey hints at Isle of Man TT debut despite making promise to his dad",
-    "link": "https://www.visordown.com/news/storm-stacey-hints-isle-man-tt-debut-despite-making-promise-his-dad",
-    "pub_date": "2026-12-18T11:17:04+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-18t112243.729.png?width=1200",
-    "score": 23,
-    "score_reasons": [
-      "mid-tier keywords x1 (+7)",
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)"
-    ]
-  },
-  {
-    "position": 4,
-    "title": "Brand Hatch circuit changes: Is Formula E worth sacrificing Brands Hatch's history for?",
-    "link": "https://www.visordown.com/news/brand-hatch-circuit-changes-formula-e-worth-sacrificing-brands-hatchs-history",
-    "pub_date": "2026-12-18T10:52:08+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/field/image/48525.jpg?width=1200",
-    "score": 16,
-    "score_reasons": [
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)"
-    ]
-  },
-  {
-    "position": 5,
-    "title": "Honda patent reveals motorcycle lane-keeping tech that can steer for you",
-    "link": "https://www.visordown.com/news/honda-patent-reveals-motorcycle-lane-keeping-tech-can-steer-you",
-    "pub_date": "2026-12-16T13:58:26+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-12/screenshot-2026-12-16-at-13.48.05.png?width=1200",
-    "score": -51,
-    "score_reasons": [
-      "top-tier keywords x1 (+12)",
-      "mid-tier keywords x3 (+21)",
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 6,
     "title": "Original Lamborghini Design 90 featuring a Kawasaki GPz900R engine goes up for sale",
     "link": "https://www.visordown.com/news/original-lamborghini-design-90-featuring-kawasaki-gpz900r-engine-goes-sale",
     "pub_date": "2026-12-18T07:30:00+00:00",
@@ -90,27 +16,11 @@
     ]
   },
   {
-    "position": 7,
-    "title": "Yamaha YE-01 and YE-02 trademarks suggest electric dirt bikes could be its next big EV move",
-    "link": "https://www.visordown.com/news/yamaha-ye-01-and-ye-02-trademarks-suggest-electric-dirt-bikes-could-be-its-next-big-ev-move",
-    "pub_date": "2026-12-17T09:24:05+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-12/yamaha-ye-01-02.jpeg?width=1200",
-    "score": -58,
-    "score_reasons": [
-      "top-tier keywords x1 (+12)",
-      "mid-tier keywords x2 (+14)",
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 8,
-    "title": "Ducati Corse-inspired Silence S02 Paddock electric scooter goes on sale",
-    "link": "https://www.visordown.com/news/ducati-corse-inspired-silence-s02-paddock-electric-scooter-goes-sale",
-    "pub_date": "2026-12-16T14:30:37+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-12/silence-s02-paddock-04.png?width=1200",
+    "position": 2,
+    "title": "Aprilia’s newest limited-edition RSV4 is officially available to order",
+    "link": "https://www.visordown.com/news/aprilias-newest-limited-edition-rsv4-officially-available-buy",
+    "pub_date": "2026-12-19T07:30:00+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-12/04-aprilia-rsv4-obscure-spe.jpg?width=1200",
     "score": -65,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
@@ -122,7 +32,23 @@
     ]
   },
   {
-    "position": 9,
+    "position": 3,
+    "title": "Norton V8 restored by Allen Millyard set for land speed record attempt featuring Henry Cole",
+    "link": "https://www.visordown.com/news/norton-v8-restored-allen-millyard-set-land-speed-record-attempt-featuring-henry-cole",
+    "pub_date": "2026-12-18T13:48:10+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-18t134752.321.png?width=1200",
+    "score": -65,
+    "score_reasons": [
+      "top-tier keywords x1 (+12)",
+      "mid-tier keywords x1 (+7)",
+      "has image (+4)",
+      "within 72h (+10)",
+      "good title length (+2)",
+      "previously used URL (-100)"
+    ]
+  },
+  {
+    "position": 4,
     "title": "Two-stroke V4 Suter MMX 500 goes up for sale with six-figure price tag",
     "link": "https://www.visordown.com/news/two-stroke-v4-suter-mmx-500-goes-sale-six-figure-price-tag",
     "pub_date": "2026-12-17T10:40:00+00:00",
@@ -137,37 +63,7 @@
     ]
   },
   {
-    "position": 10,
-    "title": "RAPID Training becomes first UK school recognised by European motorcycle body",
-    "link": "https://www.visordown.com/news/rapid-training-becomes-first-uk-school-recognised-european-motorcycle-body",
-    "pub_date": "2026-12-17T09:55:07+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-05/237931_rapid_14_15_4_26_jamiemorris_r3jm3467_jpg.jpg?width=1200",
-    "score": -70,
-    "score_reasons": [
-      "mid-tier keywords x2 (+14)",
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 11,
-    "title": "Electric bike sales surge in African country after fuel price hike - will it happen in the UK?",
-    "link": "https://www.visordown.com/news/electric-bike-sales-surge-african-country-after-fuel-price-hike-will-it-happen-uk",
-    "pub_date": "2026-12-16T15:42:07+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-16t160033.735.png?width=1200",
-    "score": -70,
-    "score_reasons": [
-      "mid-tier keywords x2 (+14)",
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 12,
+    "position": 5,
     "title": "Meccano launches Ducati Monster construction kit with 315 pieces",
     "link": "https://www.visordown.com/news/meccano-launches-ducati-monster-construction-kit-315-pieces",
     "pub_date": "2026-12-18T08:43:36+00:00",
@@ -182,7 +78,7 @@
     ]
   },
   {
-    "position": 13,
+    "position": 6,
     "title": "Ducati officially names Marc Marquez MotoGP replacement for 2027",
     "link": "https://www.visordown.com/news/ducati-officially-names-marc-marquez-motogp-replacement-2027",
     "pub_date": "2026-12-17T15:30:11+00:00",
@@ -197,7 +93,7 @@
     ]
   },
   {
-    "position": 14,
+    "position": 7,
     "title": "Norton wins environmental award for its Solihull factory",
     "link": "https://www.visordown.com/news/norton-wins-environmental-award-its-solihull-factory",
     "pub_date": "2026-12-17T13:51:06+00:00",
@@ -212,14 +108,14 @@
     ]
   },
   {
-    "position": 15,
-    "title": "Harley-Davidson secures $580,400 funding to reward Bagger World Cup riders",
-    "link": "https://www.visordown.com/news/harley-davidson-secures-580000-funding-reward-bagger-world-cup-riders",
-    "pub_date": "2026-12-16T10:01:44+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-12/dunlop-x-fim-bagger-world-cup-tuned-by-dynojet_14.jpg?width=1200",
-    "score": -72,
+    "position": 8,
+    "title": "Storm Stacey hints at Isle of Man TT debut despite making promise to his dad",
+    "link": "https://www.visordown.com/news/storm-stacey-hints-isle-man-tt-debut-despite-making-promise-his-dad",
+    "pub_date": "2026-12-18T11:17:04+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-18t112243.729.png?width=1200",
+    "score": -77,
     "score_reasons": [
-      "top-tier keywords x1 (+12)",
+      "mid-tier keywords x1 (+7)",
       "has image (+4)",
       "within 72h (+10)",
       "good title length (+2)",
@@ -227,7 +123,7 @@
     ]
   },
   {
-    "position": 16,
+    "position": 9,
     "title": "This TVS rally bike could be the ultimate lightweight green-laning tool",
     "link": "https://www.visordown.com/news/tvs-rally-bike-could-be-ultimate-lightweight-green-laning-tool",
     "pub_date": "2026-12-18T09:06:21+00:00",
@@ -242,7 +138,7 @@
     ]
   },
   {
-    "position": 17,
+    "position": 10,
     "title": "24 Heures Motos organisers to let the public ride their bikes on track!",
     "link": "https://www.visordown.com/news/24-heures-motos-organisers-let-public-ride-their-bikes-track",
     "pub_date": "2026-12-17T15:01:25+00:00",
@@ -257,14 +153,13 @@
     ]
   },
   {
-    "position": 18,
-    "title": "Bemsee motorcycle photographer Rachel Bourne dies at 55",
-    "link": "https://www.visordown.com/news/bemsee-motorcycle-photographer-rachel-bourne-dies-55",
-    "pub_date": "2026-12-17T09:19:37+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-17t092152.719.png?width=1200",
-    "score": -77,
+    "position": 11,
+    "title": "Brand Hatch circuit changes: Is Formula E worth sacrificing Brands Hatch's history for?",
+    "link": "https://www.visordown.com/news/brand-hatch-circuit-changes-formula-e-worth-sacrificing-brands-hatchs-history",
+    "pub_date": "2026-12-18T10:52:08+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/field/image/48525.jpg?width=1200",
+    "score": -84,
     "score_reasons": [
-      "mid-tier keywords x1 (+7)",
       "has image (+4)",
       "within 72h (+10)",
       "good title length (+2)",
@@ -272,7 +167,7 @@
     ]
   },
   {
-    "position": 19,
+    "position": 12,
     "title": "Marc Marquez reveals toughest MotoGP opponent of his career",
     "link": "https://www.visordown.com/news/marc-marquez-reveals-toughest-motogp-opponent-his-career",
     "pub_date": "2026-12-18T09:10:33+00:00",
@@ -286,11 +181,25 @@
     ]
   },
   {
-    "position": 20,
+    "position": 13,
     "title": "FIM Latin America wins 2026 Intercontinental Games on home soil",
     "link": "https://www.visordown.com/news/fim-latin-america-wins-2026-intercontinental-games-home-soil",
     "pub_date": "2026-12-17T12:43:22+00:00",
     "image_url": "https://www.visordown.com/sites/default/files/2026-12/2026-fim-interconental-games.jpg?width=1200",
+    "score": -84,
+    "score_reasons": [
+      "has image (+4)",
+      "within 72h (+10)",
+      "good title length (+2)",
+      "previously used URL (-100)"
+    ]
+  },
+  {
+    "position": 14,
+    "title": "MotoGP top speed record holder unsure about 850cc engine switch",
+    "link": "https://www.visordown.com/news/motogp-top-speed-record-holder-unsure-about-850cc-engine-switch",
+    "pub_date": "2026-12-17T11:52:36+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-12/gng_1369389_hires.jpg?width=1200",
     "score": -84,
     "score_reasons": [
       "has image (+4)",

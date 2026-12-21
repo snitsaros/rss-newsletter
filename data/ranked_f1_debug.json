@@ -1,13 +1,14 @@
 [
   {
     "position": 1,
-    "title": "Lewis Hamilton pinpoints main area Ferrari must improve for F1 2027",
-    "link": "https://www.crash.net/f1/news/1112301/1/lewis-hamilton-pinpoints-main-area-ferrari-must-improve-f1-2027",
-    "pub_date": "2026-12-20T09:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-11/xpb_1457879_hires.jpg?width=1200",
-    "score": 45,
+    "title": "Max Verstappen’s former race engineer had ‘given up all hope’ at 2021 Abu Dhabi GP",
+    "link": "https://www.crash.net/f1/news/1112444/1/max-verstappens-former-race-engineer-had-given-all-hope-2021-abu-dhabi-gp",
+    "pub_date": "2026-12-21T09:30:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1126276_hires.jpg?width=1200",
+    "score": 40,
     "score_reasons": [
-      "top-tier keywords x2 (+24)",
+      "top-tier keywords x1 (+12)",
+      "mid-tier keywords x1 (+7)",
       "has image (+4)",
       "within 18h (+10)",
       "within 6h (+5)",
@@ -16,27 +17,56 @@
   },
   {
     "position": 2,
-    "title": "Lando Norris loses number one on his car despite ‘best year in F1’",
-    "link": "https://www.crash.net/f1/news/1112254/1/lando-norris-loses-number-one-his-car-despite-best-year-f1",
-    "pub_date": "2026-12-19T11:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1453957_hires.jpg?width=1200",
-    "score": -2,
+    "title": "Lewis Hamilton comes under fire from Jeremy Clarkson over ‘weird view of the world’",
+    "link": "https://www.crash.net/f1/news/1112446/1/lewis-hamilton-comes-under-fire-jeremy-clarkson-over-weird-view-world",
+    "pub_date": "2026-12-21T11:25:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1458676_hires_0.jpg?width=1200",
+    "score": 33,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
       "has image (+4)",
-      "between 18-24h (-20)",
+      "within 18h (+10)",
+      "within 6h (+5)",
       "good title length (+2)"
     ]
   },
   {
     "position": 3,
-    "title": "George Russell faces make-or-break winter after F1 title humiliation",
-    "link": "https://www.crash.net/f1/feature/1112251/1/george-russell-faces-make-or-break-winter-after-f1-title-humiliation",
-    "pub_date": "2026-12-19T09:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1460151_hires.jpg?width=1200",
-    "score": -182,
+    "title": "Former F1 driver could face prison sentence over alleged luxury car fraud",
+    "link": "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud",
+    "pub_date": "2026-12-21T10:25:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_725385_hires.jpg?width=1200",
+    "score": 21,
+    "score_reasons": [
+      "has image (+4)",
+      "within 18h (+10)",
+      "within 6h (+5)",
+      "good title length (+2)"
+    ]
+  },
+  {
+    "position": 4,
+    "title": "David Coulthard issues ‘be careful what you wish for’ Ferrari warning",
+    "link": "https://www.crash.net/f1/news/1112404/1/david-coulthard-issues-be-careful-what-you-wish-ferrari-warning",
+    "pub_date": "2026-12-20T11:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/21-bra-gp-2026-sat_84e7ef89-263a-4fac-ba66-d7283b2289b5.jpg?width=1200",
+    "score": -82,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
+      "has image (+4)",
+      "older than 24h (-100)",
+      "good title length (+2)"
+    ]
+  },
+  {
+    "position": 5,
+    "title": "Lewis Hamilton pinpoints main area Ferrari must improve for F1 2027",
+    "link": "https://www.crash.net/f1/news/1112301/1/lewis-hamilton-pinpoints-main-area-ferrari-must-improve-f1-2027",
+    "pub_date": "2026-12-20T09:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-11/xpb_1457879_hires.jpg?width=1200",
+    "score": -170,
+    "score_reasons": [
+      "top-tier keywords x2 (+24)",
       "has image (+4)",
       "older than 24h (-100)",
       "good title length (+2)",

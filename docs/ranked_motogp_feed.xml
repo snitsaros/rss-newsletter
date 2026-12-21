@@ -7,8 +7,28 @@
     <language>en-gb</language>
     <atom:link rel="self" href="https://snitsaros.github.io/rss-newsletter/ranked_motogp_feed.xml" />
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 20 Dec 2026 10:06:48 +0000</lastBuildDate>
-    <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:46:39 +0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
+    <item>
+      <title>Fabio Quartararo picks Yamaha MotoGP highlight: “Nobody expected me to do anything”</title>
+      <link>https://www.crash.net/motogp/news/1112356/1/fabio-quartararo-picks-yamaha-motogp-highlight-nobody-expected-me-do-anything</link>
+      <description>Fabio Quartararo has picked out his best memory of his Yamaha MotoGP stint</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-10/gng_1350867_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112356/1/fabio-quartararo-picks-yamaha-motogp-highlight-nobody-expected-me-do-anything</guid>
+      <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
+    <item>
+      <title>Marc Marquez warns MotoGP must “take care with the riders” after final race</title>
+      <link>https://www.crash.net/motogp/news/1112282/1/marc-marquez-warns-motogp-must-take-care-riders-after-final-race</link>
+      <description>Marc Marquez has warned MotoGP it must “take care with the riders” after finishing his own career in Valencia.</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-11/gng_1367151_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112282/1/marc-marquez-warns-motogp-must-take-care-riders-after-final-race</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
     <item>
       <title>Which MotoGP riders are signed for 2028?</title>
       <link>https://www.crash.net/motogp/news/1112321/1/which-motogp-riders-are-signed-2028</link>
@@ -27,16 +47,6 @@
       <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_427121_hires.jpg?width=1200" type="image/jpeg" />
       <guid isPermaLink="true">https://www.crash.net/motogp/feature/1112264/1/ranking-best-bikes-motogps-vast-1000cc-era</guid>
       <pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
-    </item>
-    <item>
-      <title>Marc Marquez reveals moment responsibility of MotoGP fame hit him</title>
-      <link>https://www.crash.net/motogp/news/1112281/1/marc-marquez-reveals-moment-responsibility-motogp-fame-hit-him</link>
-      <description>Marc Marquez has looked back on the moment where he realised the responsibility that comes with the fame of being a MotoGP rider.</description>
-      <category>MotoGP</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-11/gng_1369033_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112281/1/marc-marquez-reveals-moment-responsibility-motogp-fame-hit-him</guid>
-      <pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
       <source url="https://www.crash.net/rss/motogp">Crash.net</source>
     </item>
   </channel>

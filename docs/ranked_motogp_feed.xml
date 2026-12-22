@@ -7,8 +7,28 @@
     <language>en-gb</language>
     <atom:link rel="self" href="https://snitsaros.github.io/rss-newsletter/ranked_motogp_feed.xml" />
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 21 Dec 2026 11:46:39 +0000</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:33:08 +0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 10:00:00 +0000</pubDate>
+    <item>
+      <title>Marc Marquez recalls moment of “liberation” in his MotoGP career</title>
+      <link>https://www.crash.net/motogp/news/1112366/1/marc-marquez-recalls-moment-liberation-his-motogp-career</link>
+      <description>Marc Marquez reflects on the 2023 Valencia test as a key moment in his career</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1112991_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112366/1/marc-marquez-recalls-moment-liberation-his-motogp-career</guid>
+      <pubDate>Tue, 22 Dec 2026 10:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
+    <item>
+      <title>How do MotoGP’s 2027 rookies stack up against previous generations?</title>
+      <link>https://www.crash.net/motogp/feature/1112265/1/how-do-motogps-2027-rookies-stack-against-previous-generations</link>
+      <description>MotoGP has five rookies coming in 2027, but how do they stack up against rookies of the past?</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1369599_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/feature/1112265/1/how-do-motogps-2027-rookies-stack-against-previous-generations</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
     <item>
       <title>Fabio Quartararo picks Yamaha MotoGP highlight: “Nobody expected me to do anything”</title>
       <link>https://www.crash.net/motogp/news/1112356/1/fabio-quartararo-picks-yamaha-motogp-highlight-nobody-expected-me-do-anything</link>
@@ -27,26 +47,6 @@
       <enclosure url="https://www.crash.net/sites/default/files/2026-11/gng_1367151_hires.jpg?width=1200" type="image/jpeg" />
       <guid isPermaLink="true">https://www.crash.net/motogp/news/1112282/1/marc-marquez-warns-motogp-must-take-care-riders-after-final-race</guid>
       <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
-    </item>
-    <item>
-      <title>Which MotoGP riders are signed for 2028?</title>
-      <link>https://www.crash.net/motogp/news/1112321/1/which-motogp-riders-are-signed-2028</link>
-      <description>Most riders start two-year MotoGP deals in 2027, but several riders are out of sync with the usual contract cycle.</description>
-      <category>MotoGP</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1349759_hires_1600x900.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112321/1/which-motogp-riders-are-signed-2028</guid>
-      <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
-    </item>
-    <item>
-      <title>Ranking the best bikes of MotoGP’s vast 1,000cc era</title>
-      <link>https://www.crash.net/motogp/feature/1112264/1/ranking-best-bikes-motogps-vast-1000cc-era</link>
-      <description>MotoGP’s 1,000cc era produced many excellent and memorable motorcycles, but which was the best?</description>
-      <category>MotoGP</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_427121_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/motogp/feature/1112264/1/ranking-best-bikes-motogps-vast-1000cc-era</guid>
-      <pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
       <source url="https://www.crash.net/rss/motogp">Crash.net</source>
     </item>
   </channel>

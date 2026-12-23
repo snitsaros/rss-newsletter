@@ -7,8 +7,38 @@
     <language>en-gb</language>
     <atom:link rel="self" href="https://snitsaros.github.io/rss-newsletter/ranked_motogp_feed.xml" />
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 22 Dec 2026 11:33:08 +0000</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 10:00:00 +0000</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:27:12 +0000</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+    <item>
+      <title>Marc Marquez “cut from the same cloth” as Marco Simoncelli</title>
+      <link>https://www.crash.net/motogp/news/1112284/1/marc-marquez-cut-same-cloth-marco-simoncelli</link>
+      <description>Paolo Simoncelli thinks Marc Marquez was “cut from the same cloth” as his son, Marco.</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1368366_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112284/1/marc-marquez-cut-same-cloth-marco-simoncelli</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
+    <item>
+      <title>MotoGP “devastated” after worker dies at Adelaide track</title>
+      <link>https://www.crash.net/motogp/news/1112454/1/motogp-devastated-after-worker-dies-adelaide-track</link>
+      <description>A worker has died at the Adelaide MotoGP track</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-09/adelaide-aerial_1600x900.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112454/1/motogp-devastated-after-worker-dies-adelaide-track</guid>
+      <pubDate>Tue, 22 Dec 2026 13:52:50 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
+    <item>
+      <title>Ai Ogura rates his breakout 2026 MotoGP season</title>
+      <link>https://www.crash.net/motogp/news/1112382/1/ai-ogura-rates-his-breakout-2026-motogp-season</link>
+      <description>Ai Ogura has given his rating for his 2026 season</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-08/gng_1334574_hires_1600x900.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112382/1/ai-ogura-rates-his-breakout-2026-motogp-season</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
     <item>
       <title>Marc Marquez recalls moment of “liberation” in his MotoGP career</title>
       <link>https://www.crash.net/motogp/news/1112366/1/marc-marquez-recalls-moment-liberation-his-motogp-career</link>
@@ -27,26 +57,6 @@
       <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1369599_hires.jpg?width=1200" type="image/jpeg" />
       <guid isPermaLink="true">https://www.crash.net/motogp/feature/1112265/1/how-do-motogps-2027-rookies-stack-against-previous-generations</guid>
       <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
-    </item>
-    <item>
-      <title>Fabio Quartararo picks Yamaha MotoGP highlight: “Nobody expected me to do anything”</title>
-      <link>https://www.crash.net/motogp/news/1112356/1/fabio-quartararo-picks-yamaha-motogp-highlight-nobody-expected-me-do-anything</link>
-      <description>Fabio Quartararo has picked out his best memory of his Yamaha MotoGP stint</description>
-      <category>MotoGP</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-10/gng_1350867_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112356/1/fabio-quartararo-picks-yamaha-motogp-highlight-nobody-expected-me-do-anything</guid>
-      <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
-    </item>
-    <item>
-      <title>Marc Marquez warns MotoGP must “take care with the riders” after final race</title>
-      <link>https://www.crash.net/motogp/news/1112282/1/marc-marquez-warns-motogp-must-take-care-riders-after-final-race</link>
-      <description>Marc Marquez has warned MotoGP it must “take care with the riders” after finishing his own career in Valencia.</description>
-      <category>MotoGP</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-11/gng_1367151_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112282/1/marc-marquez-warns-motogp-must-take-care-riders-after-final-race</guid>
-      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
       <source url="https://www.crash.net/rss/motogp">Crash.net</source>
     </item>
   </channel>

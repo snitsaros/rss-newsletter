@@ -1,13 +1,13 @@
 [
   {
     "position": 1,
-    "title": "Max Verstappen responds to glowing Dale Earnhardt Jr. praise ahead of Daytona debut",
-    "link": "https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut",
-    "pub_date": "2026-12-22T11:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1451107_hires.jpg?width=1200",
-    "score": 33,
+    "title": "George Russell urged to leave Mercedes and join rival F1 team by Guenther Steiner",
+    "link": "https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner",
+    "pub_date": "2026-12-23T10:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1460073_hires.jpg?width=1200",
+    "score": 45,
     "score_reasons": [
-      "top-tier keywords x1 (+12)",
+      "top-tier keywords x2 (+24)",
       "has image (+4)",
       "within 18h (+10)",
       "within 6h (+5)",
@@ -16,10 +16,10 @@
   },
   {
     "position": 2,
-    "title": "Kimi Antonelli relishing much-needed F1 break after ‘intense’’ season",
-    "link": "https://www.crash.net/f1/news/1112302/1/kimi-antonelli-relishing-much-needed-f1-break-after-intense-season",
-    "pub_date": "2026-12-22T09:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-11/xpb_1455706_hires.jpg?width=1200",
+    "title": "Fernando Alonso reveals his top four F1 drivers - including himself",
+    "link": "https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself",
+    "pub_date": "2026-12-23T09:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1459547_hires.jpg?width=1200",
     "score": 33,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
@@ -31,24 +31,10 @@
   },
   {
     "position": 3,
-    "title": "Ferrari told Lewis Hamilton does not deserve number one status over Charles Leclerc",
-    "link": "https://www.crash.net/f1/news/1112450/1/ferrari-told-lewis-hamilton-does-not-deserve-number-one-status-over-charles",
-    "pub_date": "2026-12-21T14:25:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1460256_hires_0.jpg?width=1200",
-    "score": 22,
-    "score_reasons": [
-      "top-tier keywords x3 (+36)",
-      "has image (+4)",
-      "between 18-24h (-20)",
-      "good title length (+2)"
-    ]
-  },
-  {
-    "position": 4,
-    "title": "Which F1 team had the worst reliability in 2026?",
-    "link": "https://www.crash.net/f1/news/1112416/1/which-f1-team-had-worst-reliability-2026",
-    "pub_date": "2026-12-22T10:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1443813_hires.jpg?width=1200",
+    "title": "Alex Albon admits Williams have ‘big mountain to climb’ to catch F1 midfield rivals in 2027",
+    "link": "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027",
+    "pub_date": "2026-12-23T11:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1458891_hires.jpg?width=1200",
     "score": 21,
     "score_reasons": [
       "has image (+4)",
@@ -58,68 +44,11 @@
     ]
   },
   {
-    "position": 5,
-    "title": "Max Verstappen explains why new F1 race engineer doesn’t need to replicate Gianpiero Lambiase",
-    "link": "https://www.crash.net/f1/news/1112453/1/max-verstappen-explains-why-new-f1-race-engineer-doesnt-need-replicate-gianpiero",
-    "pub_date": "2026-12-21T16:20:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1446677_hires.jpg?width=1200",
-    "score": 10,
-    "score_reasons": [
-      "top-tier keywords x2 (+24)",
-      "has image (+4)",
-      "between 18-24h (-20)",
-      "good title length (+2)"
-    ]
-  },
-  {
-    "position": 6,
-    "title": "Guenther Steiner claims Fred Vasseur ‘regrets’ signing Lewis Hamilton for Ferrari",
-    "link": "https://www.crash.net/f1/news/1112451/1/guenther-steiner-claims-fred-vasseur-regrets-signing-lewis-hamilton-ferrari",
-    "pub_date": "2026-12-21T15:40:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1418642_hires.jpg?width=1200",
-    "score": 10,
-    "score_reasons": [
-      "top-tier keywords x2 (+24)",
-      "has image (+4)",
-      "between 18-24h (-20)",
-      "good title length (+2)"
-    ]
-  },
-  {
-    "position": 7,
-    "title": "Aston Martin announce two major F1 team changes after disaster 2026 season",
-    "link": "https://www.crash.net/f1/news/1112449/1/aston-martin-announce-two-major-f1-team-changes-after-disaster-2026-season",
-    "pub_date": "2026-12-21T13:40:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1459781_hires.jpg?width=1200",
-    "score": -14,
-    "score_reasons": [
-      "has image (+4)",
-      "between 18-24h (-20)",
-      "good title length (+2)"
-    ]
-  },
-  {
-    "position": 8,
-    "title": "Max Verstappen’s former race engineer had ‘given up all hope’ at 2021 Abu Dhabi GP",
-    "link": "https://www.crash.net/f1/news/1112444/1/max-verstappens-former-race-engineer-had-given-all-hope-2021-abu-dhabi-gp",
-    "pub_date": "2026-12-21T09:30:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1126276_hires.jpg?width=1200",
-    "score": -175,
-    "score_reasons": [
-      "top-tier keywords x1 (+12)",
-      "mid-tier keywords x1 (+7)",
-      "has image (+4)",
-      "older than 24h (-100)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 9,
-    "title": "Lewis Hamilton comes under fire from Jeremy Clarkson over ‘weird view of the world’",
-    "link": "https://www.crash.net/f1/news/1112446/1/lewis-hamilton-comes-under-fire-jeremy-clarkson-over-weird-view-world",
-    "pub_date": "2026-12-21T11:25:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-10/xpb_1446858_hires.jpg?width=1200",
+    "position": 4,
+    "title": "Max Verstappen responds to glowing Dale Earnhardt Jr. praise ahead of Daytona debut",
+    "link": "https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut",
+    "pub_date": "2026-12-22T11:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1451107_hires.jpg?width=1200",
     "score": -182,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
@@ -130,11 +59,26 @@
     ]
   },
   {
-    "position": 10,
-    "title": "Former F1 driver could face prison sentence over alleged luxury car fraud",
-    "link": "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud",
-    "pub_date": "2026-12-21T10:25:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_725385_hires.jpg?width=1200",
+    "position": 5,
+    "title": "Kimi Antonelli relishing much-needed F1 break after ‘intense’’ season",
+    "link": "https://www.crash.net/f1/news/1112302/1/kimi-antonelli-relishing-much-needed-f1-break-after-intense-season",
+    "pub_date": "2026-12-22T09:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-11/xpb_1455706_hires.jpg?width=1200",
+    "score": -182,
+    "score_reasons": [
+      "top-tier keywords x1 (+12)",
+      "has image (+4)",
+      "older than 24h (-100)",
+      "good title length (+2)",
+      "previously used URL (-100)"
+    ]
+  },
+  {
+    "position": 6,
+    "title": "Which F1 team had the worst reliability in 2026?",
+    "link": "https://www.crash.net/f1/news/1112416/1/which-f1-team-had-worst-reliability-2026",
+    "pub_date": "2026-12-22T10:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1443813_hires.jpg?width=1200",
     "score": -194,
     "score_reasons": [
       "has image (+4)",

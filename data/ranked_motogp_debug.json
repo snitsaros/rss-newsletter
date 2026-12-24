@@ -1,10 +1,10 @@
 [
   {
     "position": 1,
-    "title": "Marc Marquez “cut from the same cloth” as Marco Simoncelli",
-    "link": "https://www.crash.net/motogp/news/1112284/1/marc-marquez-cut-same-cloth-marco-simoncelli",
-    "pub_date": "2026-12-23T09:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1368366_hires.jpg?width=1200",
+    "title": "How Marc Marquez utilised “opposite” riding approach in MotoGP",
+    "link": "https://www.crash.net/motogp/news/1112285/1/how-marc-marquez-utilised-opposite-riding-approach-motogp",
+    "pub_date": "2026-12-24T08:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_670732_hires.jpg?width=1200",
     "score": 33,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
@@ -16,12 +16,14 @@
   },
   {
     "position": 2,
-    "title": "MotoGP “devastated” after worker dies at Adelaide track",
-    "link": "https://www.crash.net/motogp/news/1112454/1/motogp-devastated-after-worker-dies-adelaide-track",
-    "pub_date": "2026-12-22T13:52:50+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-09/adelaide-aerial_1600x900.jpg?width=1200",
-    "score": -14,
+    "title": "MotoGP 2026: Marco Bezzecchi beat Marc Marquez on Sundays, lost title on Saturdays",
+    "link": "https://www.crash.net/motogp/news/1112252/1/motogp-2026-marco-bezzecchi-beat-marc-marquez-sundays-lost-title-saturdays",
+    "pub_date": "2026-12-23T12:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1360070_hires_1600x900.jpg?width=1200",
+    "score": 12,
     "score_reasons": [
+      "top-tier keywords x1 (+12)",
+      "mid-tier keywords x2 (+14)",
       "has image (+4)",
       "between 18-24h (-20)",
       "good title length (+2)"
@@ -29,10 +31,24 @@
   },
   {
     "position": 3,
-    "title": "Ai Ogura rates his breakout 2026 MotoGP season",
-    "link": "https://www.crash.net/motogp/news/1112382/1/ai-ogura-rates-his-breakout-2026-motogp-season",
-    "pub_date": "2026-12-22T12:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-08/gng_1334574_hires_1600x900.jpg?width=1200",
+    "title": "Timeline given for when 850cc MotoGP bikes will be as fast as 1000cc machines",
+    "link": "https://www.crash.net/motogp/news/1112384/1/timeline-given-when-850cc-motogp-bikes-will-be-fast-1000cc-machines",
+    "pub_date": "2026-12-23T12:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369929_hires.jpg?width=1200",
+    "score": -2,
+    "score_reasons": [
+      "top-tier keywords x1 (+12)",
+      "has image (+4)",
+      "between 18-24h (-20)",
+      "good title length (+2)"
+    ]
+  },
+  {
+    "position": 4,
+    "title": "Trackhouse announces Manu Gonzalez as Raul Fernandez’s MotoGP replacement",
+    "link": "https://www.crash.net/motogp/news/1112316/1/trackhouse-announces-manu-gonzalez-raul-fernandezs-motogp-replacement",
+    "pub_date": "2026-12-23T15:07:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-11/manuel-gonzalez-moto2-2026-valencia-champion.jpg?width=1200",
     "score": -14,
     "score_reasons": [
       "has image (+4)",
@@ -41,28 +57,27 @@
     ]
   },
   {
-    "position": 4,
-    "title": "Marc Marquez recalls moment of “liberation” in his MotoGP career",
-    "link": "https://www.crash.net/motogp/news/1112366/1/marc-marquez-recalls-moment-liberation-his-motogp-career",
-    "pub_date": "2026-12-22T10:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1112991_hires.jpg?width=1200",
-    "score": -182,
+    "position": 5,
+    "title": "Former MotoGP racer and WorldSBK champion confirms next career move",
+    "link": "https://www.crash.net/wsbk/news/1112455/1/former-motogp-racer-and-worldsbk-champion-confirms-next-career-move",
+    "pub_date": "2026-12-23T15:00:48+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/site-image-resize-2026-12-23t143614.844.png?width=1200",
+    "score": -14,
     "score_reasons": [
-      "top-tier keywords x1 (+12)",
       "has image (+4)",
-      "older than 24h (-100)",
-      "good title length (+2)",
-      "previously used URL (-100)"
+      "between 18-24h (-20)",
+      "good title length (+2)"
     ]
   },
   {
-    "position": 5,
-    "title": "How do MotoGP’s 2027 rookies stack up against previous generations?",
-    "link": "https://www.crash.net/motogp/feature/1112265/1/how-do-motogps-2027-rookies-stack-against-previous-generations",
-    "pub_date": "2026-12-22T08:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369599_hires.jpg?width=1200",
-    "score": -194,
+    "position": 6,
+    "title": "Marc Marquez “cut from the same cloth” as Marco Simoncelli",
+    "link": "https://www.crash.net/motogp/news/1112284/1/marc-marquez-cut-same-cloth-marco-simoncelli",
+    "pub_date": "2026-12-23T09:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1368366_hires.jpg?width=1200",
+    "score": -182,
     "score_reasons": [
+      "top-tier keywords x1 (+12)",
       "has image (+4)",
       "older than 24h (-100)",
       "good title length (+2)",

@@ -7,56 +7,66 @@
     <language>en-gb</language>
     <atom:link rel="self" href="https://snitsaros.github.io/rss-newsletter/ranked_motogp_feed.xml" />
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 11:27:12 +0000</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:27:06 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+    <item>
+      <title>How Marc Marquez utilised “opposite” riding approach in MotoGP</title>
+      <link>https://www.crash.net/motogp/news/1112285/1/how-marc-marquez-utilised-opposite-riding-approach-motogp</link>
+      <description>Dani Pedrosa has described how Marc Marquez’s riding style was “opposite” to what most people are taught to do.</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_670732_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112285/1/how-marc-marquez-utilised-opposite-riding-approach-motogp</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
+    <item>
+      <title>MotoGP 2026: Marco Bezzecchi beat Marc Marquez on Sundays, lost title on Saturdays</title>
+      <link>https://www.crash.net/motogp/news/1112252/1/motogp-2026-marco-bezzecchi-beat-marc-marquez-sundays-lost-title-saturdays</link>
+      <description>Marco Bezzecchi outscored Marc Marquez in Grand Prix races, but a 60-point Sprint deficit proved decisive in the combined championship standings.</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1360070_hires_1600x900.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112252/1/motogp-2026-marco-bezzecchi-beat-marc-marquez-sundays-lost-title-saturdays</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
+    <item>
+      <title>Timeline given for when 850cc MotoGP bikes will be as fast as 1000cc machines</title>
+      <link>https://www.crash.net/motogp/news/1112384/1/timeline-given-when-850cc-motogp-bikes-will-be-fast-1000cc-machines</link>
+      <description>Aprilia’s Fabiano Sterlacchini gives his views on the performance of MotoGP’s 850cc bikes</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1369929_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112384/1/timeline-given-when-850cc-motogp-bikes-will-be-fast-1000cc-machines</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
+    <item>
+      <title>Trackhouse announces Manu Gonzalez as Raul Fernandez’s MotoGP replacement</title>
+      <link>https://www.crash.net/motogp/news/1112316/1/trackhouse-announces-manu-gonzalez-raul-fernandezs-motogp-replacement</link>
+      <description>Trackhouse as confirmed Raul Fernandez’s replacement</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-11/manuel-gonzalez-moto2-2026-valencia-champion.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112316/1/trackhouse-announces-manu-gonzalez-raul-fernandezs-motogp-replacement</guid>
+      <pubDate>Wed, 23 Dec 2026 15:07:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
+    <item>
+      <title>Former MotoGP racer and WorldSBK champion confirms next career move</title>
+      <link>https://www.crash.net/wsbk/news/1112455/1/former-motogp-racer-and-worldsbk-champion-confirms-next-career-move</link>
+      <description>Alvaro Bautista follows Danilo Petrucci with move to MotoAmerica for 2027</description>
+      <category>World Superbikes</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/site-image-resize-2026-12-23t143614.844.png?width=1200" type="image/png" />
+      <guid isPermaLink="true">https://www.crash.net/wsbk/news/1112455/1/former-motogp-racer-and-worldsbk-champion-confirms-next-career-move</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:48 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
     <item>
       <title>Marc Marquez “cut from the same cloth” as Marco Simoncelli</title>
       <link>https://www.crash.net/motogp/news/1112284/1/marc-marquez-cut-same-cloth-marco-simoncelli</link>
-      <description>Paolo Simoncelli thinks Marc Marquez was “cut from the same cloth” as his son, Marco.</description>
+      <description>Paolo Simoncelli thinks Marc Marquez was “cut from the same cloth” as his son…</description>
       <category>MotoGP</category>
       <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1368366_hires.jpg?width=1200" type="image/jpeg" />
       <guid isPermaLink="true">https://www.crash.net/motogp/news/1112284/1/marc-marquez-cut-same-cloth-marco-simoncelli</guid>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
-    </item>
-    <item>
-      <title>MotoGP “devastated” after worker dies at Adelaide track</title>
-      <link>https://www.crash.net/motogp/news/1112454/1/motogp-devastated-after-worker-dies-adelaide-track</link>
-      <description>A worker has died at the Adelaide MotoGP track</description>
-      <category>MotoGP</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-09/adelaide-aerial_1600x900.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112454/1/motogp-devastated-after-worker-dies-adelaide-track</guid>
-      <pubDate>Tue, 22 Dec 2026 13:52:50 +0000</pubDate>
-      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
-    </item>
-    <item>
-      <title>Ai Ogura rates his breakout 2026 MotoGP season</title>
-      <link>https://www.crash.net/motogp/news/1112382/1/ai-ogura-rates-his-breakout-2026-motogp-season</link>
-      <description>Ai Ogura has given his rating for his 2026 season</description>
-      <category>MotoGP</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-08/gng_1334574_hires_1600x900.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112382/1/ai-ogura-rates-his-breakout-2026-motogp-season</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
-    </item>
-    <item>
-      <title>Marc Marquez recalls moment of “liberation” in his MotoGP career</title>
-      <link>https://www.crash.net/motogp/news/1112366/1/marc-marquez-recalls-moment-liberation-his-motogp-career</link>
-      <description>Marc Marquez reflects on the 2023 Valencia test as a key moment in his career</description>
-      <category>MotoGP</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1112991_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112366/1/marc-marquez-recalls-moment-liberation-his-motogp-career</guid>
-      <pubDate>Tue, 22 Dec 2026 10:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
-    </item>
-    <item>
-      <title>How do MotoGP’s 2027 rookies stack up against previous generations?</title>
-      <link>https://www.crash.net/motogp/feature/1112265/1/how-do-motogps-2027-rookies-stack-against-previous-generations</link>
-      <description>MotoGP has five rookies coming in 2027, but how do they stack up against rookies of the past?</description>
-      <category>MotoGP</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1369599_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/motogp/feature/1112265/1/how-do-motogps-2027-rookies-stack-against-previous-generations</guid>
-      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
       <source url="https://www.crash.net/rss/motogp">Crash.net</source>
     </item>
   </channel>

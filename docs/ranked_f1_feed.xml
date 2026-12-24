@@ -7,8 +7,18 @@
     <language>en-gb</language>
     <atom:link rel="self" href="https://snitsaros.github.io/rss-newsletter/ranked_f1_feed.xml" />
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 11:27:12 +0000</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:27:06 +0000</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    <item>
+      <title>How Lewis Hamilton has inspired Lando Norris to prepare for life after F1</title>
+      <link>https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1</link>
+      <description>Lando Norris sheds light on his plans to build a future outside of F1.</description>
+      <category>F1</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/xpb_1458672_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/f1">Crash.net</source>
+    </item>
     <item>
       <title>George Russell urged to leave Mercedes and join rival F1 team by Guenther Steiner</title>
       <link>https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner</link>
@@ -37,36 +47,6 @@
       <enclosure url="https://www.crash.net/sites/default/files/2026-12/xpb_1458891_hires.jpg?width=1200" type="image/jpeg" />
       <guid isPermaLink="true">https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027</guid>
       <pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/f1">Crash.net</source>
-    </item>
-    <item>
-      <title>Max Verstappen responds to glowing Dale Earnhardt Jr. praise ahead of Daytona debut</title>
-      <link>https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut</link>
-      <description>Dale Earnhardt Jr. believes Max Verstappen&#x27;s Daytona 24 Hours entry could be the biggest for the event since his legendary father&#x27;s appearance in 2001</description>
-      <category>F1</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-12/xpb_1451107_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut</guid>
-      <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/f1">Crash.net</source>
-    </item>
-    <item>
-      <title>Kimi Antonelli relishing much-needed F1 break after ‘intense’’ season</title>
-      <link>https://www.crash.net/f1/news/1112302/1/kimi-antonelli-relishing-much-needed-f1-break-after-intense-season</link>
-      <description>New F1 world champion Kimi Antonelli admits he is ready for a break.</description>
-      <category>F1</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-11/xpb_1455706_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/f1/news/1112302/1/kimi-antonelli-relishing-much-needed-f1-break-after-intense-season</guid>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/f1">Crash.net</source>
-    </item>
-    <item>
-      <title>Which F1 team had the worst reliability in 2026?</title>
-      <link>https://www.crash.net/f1/news/1112416/1/which-f1-team-had-worst-reliability-2026</link>
-      <description>Which F1 team completed the fewest - and most - racing laps in 2026?</description>
-      <category>F1</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-12/xpb_1443813_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/f1/news/1112416/1/which-f1-team-had-worst-reliability-2026</guid>
-      <pubDate>Tue, 22 Dec 2026 10:00:00 +0000</pubDate>
       <source url="https://www.crash.net/rss/f1">Crash.net</source>
     </item>
   </channel>

@@ -7,8 +7,18 @@
     <language>en-gb</language>
     <atom:link rel="self" href="https://snitsaros.github.io/rss-newsletter/ranked_f1_feed.xml" />
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 24 Dec 2026 11:27:06 +0000</lastBuildDate>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:29:57 +0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+    <item>
+      <title>The top 10 F1 drivers of 2026: Who outshone Kimi Antonelli as early favourite falls short</title>
+      <link>https://www.crash.net/f1/feature/1112342/1/top-10-f1-drivers-2026-who-outshone-kimi-antonelli-early-favourite-falls-short</link>
+      <description>Crash.net ranks the top 10 drivers of the 2026 Formula 1 season.</description>
+      <category>F1</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/si202611020017.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/f1/feature/1112342/1/top-10-f1-drivers-2026-who-outshone-kimi-antonelli-early-favourite-falls-short</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/f1">Crash.net</source>
+    </item>
     <item>
       <title>How Lewis Hamilton has inspired Lando Norris to prepare for life after F1</title>
       <link>https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1</link>
@@ -17,36 +27,6 @@
       <enclosure url="https://www.crash.net/sites/default/files/2026-12/xpb_1458672_hires.jpg?width=1200" type="image/jpeg" />
       <guid isPermaLink="true">https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1</guid>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/f1">Crash.net</source>
-    </item>
-    <item>
-      <title>George Russell urged to leave Mercedes and join rival F1 team by Guenther Steiner</title>
-      <link>https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner</link>
-      <description>Guenther Steiner believes George Russell would be better off leaving Mercedes.</description>
-      <category>F1</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-12/xpb_1460073_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner</guid>
-      <pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/f1">Crash.net</source>
-    </item>
-    <item>
-      <title>Fernando Alonso reveals his top four F1 drivers - including himself</title>
-      <link>https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself</link>
-      <description>Fernando Alonso ranks his top four F1 drivers on the current grid.</description>
-      <category>F1</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-12/xpb_1459547_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself</guid>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/f1">Crash.net</source>
-    </item>
-    <item>
-      <title>Alex Albon admits Williams have ‘big mountain to climb’ to catch F1 midfield rivals in 2027</title>
-      <link>https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027</link>
-      <description>Alex Albon has highlighted the need for improvements beyond car performance as Williams look to address shortcomings ahead of the 2027 F1 season</description>
-      <category>F1</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-12/xpb_1458891_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027</guid>
-      <pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
       <source url="https://www.crash.net/rss/f1">Crash.net</source>
     </item>
   </channel>

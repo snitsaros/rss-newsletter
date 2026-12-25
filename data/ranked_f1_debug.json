@@ -1,13 +1,14 @@
 [
   {
     "position": 1,
-    "title": "How Lewis Hamilton has inspired Lando Norris to prepare for life after F1",
-    "link": "https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1",
-    "pub_date": "2026-12-24T09:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1458672_hires.jpg?width=1200",
-    "score": 45,
+    "title": "The top 10 F1 drivers of 2026: Who outshone Kimi Antonelli as early favourite falls short",
+    "link": "https://www.crash.net/f1/feature/1112342/1/top-10-f1-drivers-2026-who-outshone-kimi-antonelli-early-favourite-falls-short",
+    "pub_date": "2026-12-25T09:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/si202611020017.jpg?width=1200",
+    "score": 40,
     "score_reasons": [
-      "top-tier keywords x2 (+24)",
+      "top-tier keywords x1 (+12)",
+      "mid-tier keywords x1 (+7)",
       "has image (+4)",
       "within 18h (+10)",
       "within 6h (+5)",
@@ -16,42 +17,13 @@
   },
   {
     "position": 2,
-    "title": "George Russell urged to leave Mercedes and join rival F1 team by Guenther Steiner",
-    "link": "https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner",
-    "pub_date": "2026-12-23T10:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1460073_hires.jpg?width=1200",
+    "title": "How Lewis Hamilton has inspired Lando Norris to prepare for life after F1",
+    "link": "https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1",
+    "pub_date": "2026-12-24T09:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1458672_hires.jpg?width=1200",
     "score": -170,
     "score_reasons": [
       "top-tier keywords x2 (+24)",
-      "has image (+4)",
-      "older than 24h (-100)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 3,
-    "title": "Fernando Alonso reveals his top four F1 drivers - including himself",
-    "link": "https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself",
-    "pub_date": "2026-12-23T09:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1459547_hires.jpg?width=1200",
-    "score": -182,
-    "score_reasons": [
-      "top-tier keywords x1 (+12)",
-      "has image (+4)",
-      "older than 24h (-100)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 4,
-    "title": "Alex Albon admits Williams have ‘big mountain to climb’ to catch F1 midfield rivals in 2027",
-    "link": "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027",
-    "pub_date": "2026-12-23T11:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1458891_hires.jpg?width=1200",
-    "score": -194,
-    "score_reasons": [
       "has image (+4)",
       "older than 24h (-100)",
       "good title length (+2)",

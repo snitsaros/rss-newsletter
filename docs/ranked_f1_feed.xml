@@ -7,8 +7,18 @@
     <language>en-gb</language>
     <atom:link rel="self" href="https://snitsaros.github.io/rss-newsletter/ranked_f1_feed.xml" />
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 25 Dec 2026 11:29:57 +0000</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:57:31 +0000</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
+    <item>
+      <title>Adrian Newey hailed despite Aston Martin F1 2026 disaster: “He is ahead of time”</title>
+      <link>https://www.crash.net/f1/news/1112328/1/adrian-newey-hailed-despite-aston-martin-f1-2026-disaster-he-ahead-time</link>
+      <description>Adrian Newey&#x27;s impact on Aston Martin has been lauded - despite the team&#x27;s torrid 2026 F1 season.</description>
+      <category>F1</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-10/xpb_1430028_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/f1/news/1112328/1/adrian-newey-hailed-despite-aston-martin-f1-2026-disaster-he-ahead-time</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/f1">Crash.net</source>
+    </item>
     <item>
       <title>The top 10 F1 drivers of 2026: Who outshone Kimi Antonelli as early favourite falls short</title>
       <link>https://www.crash.net/f1/feature/1112342/1/top-10-f1-drivers-2026-who-outshone-kimi-antonelli-early-favourite-falls-short</link>
@@ -17,16 +27,6 @@
       <enclosure url="https://www.crash.net/sites/default/files/2026-12/si202611020017.jpg?width=1200" type="image/jpeg" />
       <guid isPermaLink="true">https://www.crash.net/f1/feature/1112342/1/top-10-f1-drivers-2026-who-outshone-kimi-antonelli-early-favourite-falls-short</guid>
       <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/f1">Crash.net</source>
-    </item>
-    <item>
-      <title>How Lewis Hamilton has inspired Lando Norris to prepare for life after F1</title>
-      <link>https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1</link>
-      <description>Lando Norris sheds light on his plans to build a future outside of F1.</description>
-      <category>F1</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-12/xpb_1458672_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1</guid>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
       <source url="https://www.crash.net/rss/f1">Crash.net</source>
     </item>
   </channel>

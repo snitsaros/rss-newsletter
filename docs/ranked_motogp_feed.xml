@@ -7,8 +7,28 @@
     <language>en-gb</language>
     <atom:link rel="self" href="https://snitsaros.github.io/rss-newsletter/ranked_motogp_feed.xml" />
     <ttl>60</ttl>
-    <lastBuildDate>Sat, 26 Dec 2026 10:57:32 +0000</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:08:33 +0000</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 10:18:37 +0000</pubDate>
+    <item>
+      <title>Honda MotoGP rider Diogo Moreira involved in drink-driving incident</title>
+      <link>https://www.crash.net/motogp/news/1112456/1/honda-motogp-rider-diogo-moreira-involved-drink-driving-incident</link>
+      <description>Spanish media reports Moreira involved in a drink-driving accident</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-11/gng_1365601_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112456/1/honda-motogp-rider-diogo-moreira-involved-drink-driving-incident</guid>
+      <pubDate>Sun, 27 Dec 2026 10:18:37 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
+    <item>
+      <title>How exciting can MotoGP really be without Marc Marquez?</title>
+      <link>https://www.crash.net/motogp/feature/1112267/1/how-exciting-can-motogp-really-be-without-marc-marquez</link>
+      <description>MotoGP loses its biggest star for 2027, so how exciting can its new era really be?</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1369172_hires_1600x900.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/feature/1112267/1/how-exciting-can-motogp-really-be-without-marc-marquez</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
     <item>
       <title>Why Aprilia’s MotoGP tech boss believes it can bring back the best of Pecco Bagnaia</title>
       <link>https://www.crash.net/motogp/news/1112286/1/why-aprilias-motogp-tech-boss-believes-it-can-bring-back-best-pecco-bagnaia</link>
@@ -17,36 +37,6 @@
       <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1369206_hires_1600x900.jpg?width=1200" type="image/jpeg" />
       <guid isPermaLink="true">https://www.crash.net/motogp/news/1112286/1/why-aprilias-motogp-tech-boss-believes-it-can-bring-back-best-pecco-bagnaia</guid>
       <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
-    </item>
-    <item>
-      <title>How to get Marc Marquez’s MotoGP bike in GTA 6</title>
-      <link>https://www.crash.net/motogp/news/1112452/1/how-get-marc-marquezs-motogp-bike-gta-6</link>
-      <description>Here&#x27;s how to find and customise motorcycles in GTA 6 to recreate the MotoGP bikes of Marc Marquez, Jorge Martin, Fabio Quartararo and Joan Mir</description>
-      <category>MotoGP</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1364068_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112452/1/how-get-marc-marquezs-motogp-bike-gta-6</guid>
-      <pubDate>Fri, 25 Dec 2026 10:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
-    </item>
-    <item>
-      <title>Marc Marquez: Ranking all eight of his MotoGP world titles</title>
-      <link>https://www.crash.net/motogp/feature/1110572/1/marc-marquez-ranking-all-eight-his-motogp-world-titles</link>
-      <description>Ranking all eight of Marc Marquez&#x27;s MotoGP world titles</description>
-      <category>MotoGP</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-11/gng_1365235_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/motogp/feature/1110572/1/marc-marquez-ranking-all-eight-his-motogp-world-titles</guid>
-      <pubDate>Fri, 25 Dec 2026 08:58:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
-    </item>
-    <item>
-      <title>Top 10 MotoGP riders of 2026: Who shone and who missed out?</title>
-      <link>https://www.crash.net/motogp/feature/1112367/1/top-10-motogp-riders-2026-who-shone-and-who-missed-out</link>
-      <description>We rank the top 10 riders of the 2026 MotoGP season</description>
-      <category>MotoGP</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-11/gng_1366171_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/motogp/feature/1112367/1/top-10-motogp-riders-2026-who-shone-and-who-missed-out</guid>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
       <source url="https://www.crash.net/rss/motogp">Crash.net</source>
     </item>
   </channel>

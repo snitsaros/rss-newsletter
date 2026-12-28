@@ -7,8 +7,28 @@
     <language>en-gb</language>
     <atom:link rel="self" href="https://snitsaros.github.io/rss-newsletter/ranked_f1_feed.xml" />
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 27 Dec 2026 11:08:32 +0000</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:02:43 +0000</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+    <item>
+      <title>Lewis Hamilton compares Ferrari and Mercedes experiences after two years at Maranello</title>
+      <link>https://www.crash.net/f1/news/1112433/1/lewis-hamilton-compares-ferrari-and-mercedes-experiences-after-two-years</link>
+      <description>Lewis Hamilton believes his connection with Ferrari has reached a similar level to the one he enjoyed after two seasons with Mercedes, despite contrasting results on the track</description>
+      <category>F1</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/xpb_1435159_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/f1/news/1112433/1/lewis-hamilton-compares-ferrari-and-mercedes-experiences-after-two-years</guid>
+      <pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/f1">Crash.net</source>
+    </item>
+    <item>
+      <title>What Lando Norris has learned to accept after short-lived F1 reign</title>
+      <link>https://www.crash.net/f1/news/1112352/1/what-lando-norris-has-learned-accept-after-short-lived-f1-reign</link>
+      <description>Lando Norris opens up on his learnings from the 2026 F1 season.</description>
+      <category>F1</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/xpb_1459511_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/f1/news/1112352/1/what-lando-norris-has-learned-accept-after-short-lived-f1-reign</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/f1">Crash.net</source>
+    </item>
     <item>
       <title>Jacques Villeneuve pinpoints why F1 rivals should be scared of Max Verstappen</title>
       <link>https://www.crash.net/f1/news/1112419/1/jacques-villeneuve-pinpoints-why-f1-rivals-should-be-scared-max-verstappen</link>
@@ -17,16 +37,6 @@
       <enclosure url="https://www.crash.net/sites/default/files/2026-12/xpb_1459685_hires.jpg?width=1200" type="image/jpeg" />
       <guid isPermaLink="true">https://www.crash.net/f1/news/1112419/1/jacques-villeneuve-pinpoints-why-f1-rivals-should-be-scared-max-verstappen</guid>
       <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/f1">Crash.net</source>
-    </item>
-    <item>
-      <title>Adrian Newey hailed despite Aston Martin F1 2026 disaster: “He is ahead of time”</title>
-      <link>https://www.crash.net/f1/news/1112328/1/adrian-newey-hailed-despite-aston-martin-f1-2026-disaster-he-ahead-time</link>
-      <description>Adrian Newey&#x27;s impact on Aston Martin has been lauded - despite the team&#x27;s torrid 2026 F1 season.</description>
-      <category>F1</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-10/xpb_1430028_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/f1/news/1112328/1/adrian-newey-hailed-despite-aston-martin-f1-2026-disaster-he-ahead-time</guid>
-      <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
       <source url="https://www.crash.net/rss/f1">Crash.net</source>
     </item>
   </channel>

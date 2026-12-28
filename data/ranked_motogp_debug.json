@@ -1,13 +1,13 @@
 [
   {
     "position": 1,
-    "title": "Honda MotoGP rider Diogo Moreira involved in drink-driving incident",
-    "link": "https://www.crash.net/motogp/news/1112456/1/honda-motogp-rider-diogo-moreira-involved-drink-driving-incident",
-    "pub_date": "2026-12-27T10:18:37+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-11/gng_1365601_hires.jpg?width=1200",
-    "score": 33,
+    "title": "New 850cc MotoGP bikes “more fun, you can make the difference”",
+    "link": "https://www.crash.net/motogp/news/1112345/1/new-850cc-motogp-bikes-more-fun-you-can-make-difference",
+    "pub_date": "2026-12-28T11:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369508_hires_1600x900.jpg?width=1200",
+    "score": 28,
     "score_reasons": [
-      "top-tier keywords x1 (+12)",
+      "mid-tier keywords x1 (+7)",
       "has image (+4)",
       "within 18h (+10)",
       "within 6h (+5)",
@@ -16,13 +16,12 @@
   },
   {
     "position": 2,
-    "title": "How exciting can MotoGP really be without Marc Marquez?",
-    "link": "https://www.crash.net/motogp/feature/1112267/1/how-exciting-can-motogp-really-be-without-marc-marquez",
-    "pub_date": "2026-12-27T08:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369172_hires_1600x900.jpg?width=1200",
-    "score": 33,
+    "title": "Beating Marquez and Rossi: Retired MotoGP star reflects on his race wins",
+    "link": "https://www.crash.net/motogp/feature/1112402/1/beating-marquez-and-rossi-retired-motogp-star-reflects-his-race-wins",
+    "pub_date": "2026-12-28T13:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_819637_hires.jpg?width=1200",
+    "score": 21,
     "score_reasons": [
-      "top-tier keywords x1 (+12)",
       "has image (+4)",
       "within 18h (+10)",
       "within 6h (+5)",
@@ -31,14 +30,42 @@
   },
   {
     "position": 3,
-    "title": "Why Aprilia’s MotoGP tech boss believes it can bring back the best of Pecco Bagnaia",
-    "link": "https://www.crash.net/motogp/news/1112286/1/why-aprilias-motogp-tech-boss-believes-it-can-bring-back-best-pecco-bagnaia",
-    "pub_date": "2026-12-26T08:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369206_hires_1600x900.jpg?width=1200",
-    "score": -163,
+    "title": "PICTURES: Thrills and spills from MotoGP 2026",
+    "link": "https://www.crash.net/motogp/feature/1112331/1/pictures-thrills-and-spills-motogp-2026",
+    "pub_date": "2026-12-28T09:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/39-toprak-razgatlioglu-braking-motegi.jpg?width=1200",
+    "score": 21,
     "score_reasons": [
-      "top-tier keywords x2 (+24)",
-      "mid-tier keywords x1 (+7)",
+      "has image (+4)",
+      "within 18h (+10)",
+      "within 6h (+5)",
+      "good title length (+2)"
+    ]
+  },
+  {
+    "position": 4,
+    "title": "Honda MotoGP rider Diogo Moreira apologises for drink-driving incident",
+    "link": "https://www.crash.net/motogp/news/1112456/1/honda-motogp-rider-diogo-moreira-involved-drink-driving-incident",
+    "pub_date": "2026-12-27T17:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-11/gng_1365601_hires.jpg?width=1200",
+    "score": -102,
+    "score_reasons": [
+      "top-tier keywords x1 (+12)",
+      "has image (+4)",
+      "between 18-24h (-20)",
+      "good title length (+2)",
+      "previously used URL (-100)"
+    ]
+  },
+  {
+    "position": 5,
+    "title": "How exciting can MotoGP really be without Marc Marquez?",
+    "link": "https://www.crash.net/motogp/feature/1112267/1/how-exciting-can-motogp-really-be-without-marc-marquez",
+    "pub_date": "2026-12-27T08:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/gng_1369172_hires_1600x900.jpg?width=1200",
+    "score": -182,
+    "score_reasons": [
+      "top-tier keywords x1 (+12)",
       "has image (+4)",
       "older than 24h (-100)",
       "good title length (+2)",

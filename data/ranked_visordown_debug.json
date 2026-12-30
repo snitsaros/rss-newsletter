@@ -1,12 +1,13 @@
 [
   {
     "position": 1,
-    "title": "How a Visordown feature helped to launch Christian Iddon’s racing career",
-    "link": "https://www.visordown.com/features/how-visordown-feature-helped-launch-christian-iddons-racing-career",
-    "pub_date": "2026-12-29T08:10:51+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/article-images/gallerymain/2/22427.jpg?width=1200",
-    "score": 21,
+    "title": "One officer discharged while other remains in hospital after police motorcycle crash on M40",
+    "link": "https://www.visordown.com/news/one-officer-discharged-while-other-remains-hospital-after-police-motorcycle-crash-m40",
+    "pub_date": "2026-12-30T09:14:06+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-07/police-bike-01.jpeg?width=1200",
+    "score": 28,
     "score_reasons": [
+      "mid-tier keywords x1 (+7)",
       "has image (+4)",
       "within 72h (+10)",
       "within 6h (+5)",
@@ -15,10 +16,24 @@
   },
   {
     "position": 2,
-    "title": "UK fuel prices: Campaign group proposes alternative to switching to electric vehicles",
-    "link": "https://www.visordown.com/news/uk-fuel-prices-campaign-group-proposes-alternative-switching-electric-vehicles",
-    "pub_date": "2026-12-29T07:10:26+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2019_Speed_Twin_MONZA_FUEL_CAP.jpg?width=1200",
+    "title": "Harley-Davidson bids $27.5m for LiveWire assets while Dust Moto hangs in the balance",
+    "link": "https://www.visordown.com/news/harley-davidson-bids-275m-livewire-assets-while-dust-moto-hangs-balance",
+    "pub_date": "2026-12-29T15:11:02+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-05/livewire-dust_pulse_masonry14.jpeg?width=1200",
+    "score": 28,
+    "score_reasons": [
+      "top-tier keywords x1 (+12)",
+      "has image (+4)",
+      "within 72h (+10)",
+      "good title length (+2)"
+    ]
+  },
+  {
+    "position": 3,
+    "title": "Jailed bikers Lindsay and Craig Foreman pen open letter pleading for help",
+    "link": "https://www.visordown.com/news/jailed-bikers-lindsay-and-craig-foreman-pen-open-letter-pleading-help",
+    "pub_date": "2026-12-30T10:50:13+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2025-10/lindsay-and-craig-foreman-copy.jpg?width=1200",
     "score": 21,
     "score_reasons": [
       "has image (+4)",
@@ -28,7 +43,7 @@
     ]
   },
   {
-    "position": 3,
+    "position": 4,
     "title": "Clarke FP300 Twin Cylinder Foot Pump review",
     "link": "https://www.visordown.com/features/clarke-fp300-twin-cylinder-foot-pump-review",
     "pub_date": "2026-12-27T17:00:00+00:00",
@@ -43,26 +58,11 @@
     ]
   },
   {
-    "position": 4,
+    "position": 5,
     "title": "Honda MotoGP rider Diogo Moreira apologises after drink-driving incident",
     "link": "https://www.visordown.com/news/honda-motogp-rider-diogo-moreira-apologises-after-drink-driving-incident",
     "pub_date": "2026-12-28T10:21:46+00:00",
     "image_url": "https://www.visordown.com/sites/default/files/2026-08/img_5017.jpeg?width=1200",
-    "score": -72,
-    "score_reasons": [
-      "top-tier keywords x1 (+12)",
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 5,
-    "title": "What makes a Honda? Behind the curtain at the super-secretive Takasu Proving Ground",
-    "link": "https://www.visordown.com/features/what-makes-honda-behind-curtain-super-secretive-takasu-proving-ground",
-    "pub_date": "2026-12-26T17:00:00+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-12/609271_beyond_the_bike_the_bike_whisperers_behind_the_it_s_a_honda_feeling.jpg?width=1200",
     "score": -72,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
@@ -104,13 +104,12 @@
   },
   {
     "position": 8,
-    "title": "Clarke CHT924 58 Piece Screwdriver & Bit Set review",
-    "link": "https://www.visordown.com/features/clarke-cht924-58-piece-screwdriver-bit-set-review",
-    "pub_date": "2026-12-26T17:00:00+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-23t132134.302.png?width=1200",
-    "score": -77,
+    "title": "How a Visordown feature helped to launch Christian Iddon’s racing career",
+    "link": "https://www.visordown.com/features/how-visordown-feature-helped-launch-christian-iddons-racing-career",
+    "pub_date": "2026-12-29T08:10:51+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/article-images/gallerymain/2/22427.jpg?width=1200",
+    "score": -84,
     "score_reasons": [
-      "mid-tier keywords x1 (+7)",
       "has image (+4)",
       "within 72h (+10)",
       "good title length (+2)",
@@ -119,6 +118,20 @@
   },
   {
     "position": 9,
+    "title": "UK fuel prices: Campaign group proposes alternative to switching to electric vehicles",
+    "link": "https://www.visordown.com/news/uk-fuel-prices-campaign-group-proposes-alternative-switching-electric-vehicles",
+    "pub_date": "2026-12-29T07:10:26+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2019_Speed_Twin_MONZA_FUEL_CAP.jpg?width=1200",
+    "score": -84,
+    "score_reasons": [
+      "has image (+4)",
+      "within 72h (+10)",
+      "good title length (+2)",
+      "previously used URL (-100)"
+    ]
+  },
+  {
+    "position": 10,
     "title": "SENA Wave is like a WhatsApp group call for bikers, whatever intercom they own",
     "link": "https://www.visordown.com/news/sena-wave-whatsapp-group-call-bikers-whatever-intercom-they-own",
     "pub_date": "2026-12-28T10:33:47+00:00",

@@ -1,24 +1,10 @@
 [
   {
     "position": 1,
-    "title": "Red Bull secures futures of two more crucial F1 figures after Max Verstappen and Laurent Mekies",
-    "link": "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and",
-    "pub_date": "2026-12-28T21:55:11+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1459300_hires.jpg?width=1200",
-    "score": 40,
-    "score_reasons": [
-      "top-tier keywords x2 (+24)",
-      "has image (+4)",
-      "within 18h (+10)",
-      "good title length (+2)"
-    ]
-  },
-  {
-    "position": 2,
-    "title": "Max Verstappen outlines bullish F1 2027 target after statement win",
-    "link": "https://www.crash.net/f1/news/1112354/1/max-verstappen-outlines-bullish-f1-2027-target-after-statement-win",
-    "pub_date": "2026-12-29T09:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1460693_hires.jpg?width=1200",
+    "title": "Kimi Antonelli hopes for “super cool” multi-driver F1 2027 title fight",
+    "link": "https://www.crash.net/f1/news/1112355/1/kimi-antonelli-hopes-super-cool-multi-driver-f1-2027-title-fight",
+    "pub_date": "2026-12-30T09:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-10/xpb_1447915_hires.jpg?width=1200",
     "score": 33,
     "score_reasons": [
       "top-tier keywords x1 (+12)",
@@ -29,42 +15,29 @@
     ]
   },
   {
+    "position": 2,
+    "title": "Arvid Lindblad reveals biggest lessons from rookie F1 season",
+    "link": "https://www.crash.net/f1/news/1112438/1/arvid-lindblad-reveals-biggest-lessons-rookie-f1-season",
+    "pub_date": "2026-12-30T10:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1460075_hires.jpg?width=1200",
+    "score": 24,
+    "score_reasons": [
+      "low-tier keywords x1 (+3)",
+      "has image (+4)",
+      "within 18h (+10)",
+      "within 6h (+5)",
+      "good title length (+2)"
+    ]
+  },
+  {
     "position": 3,
-    "title": "F1 team bosses' top 10 drivers of 2026 vote revealed",
-    "link": "https://www.crash.net/f1/news/1112458/1/f1-team-bosses-top-10-drivers-2026-vote-revealed",
-    "pub_date": "2026-12-29T11:30:48+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1460226_hires.jpg?width=1200",
-    "score": 21,
+    "title": "Max Verstappen outlines bullish F1 2027 target after statement win",
+    "link": "https://www.crash.net/f1/news/1112354/1/max-verstappen-outlines-bullish-f1-2027-target-after-statement-win",
+    "pub_date": "2026-12-29T09:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1460693_hires.jpg?width=1200",
+    "score": -182,
     "score_reasons": [
-      "has image (+4)",
-      "within 18h (+10)",
-      "within 6h (+5)",
-      "good title length (+2)"
-    ]
-  },
-  {
-    "position": 4,
-    "title": "Ex-F1 driver assesses rise of influencers and slams ‘c***’ engine regulations",
-    "link": "https://www.crash.net/f1/news/1112436/1/ex-f1-driver-assesses-rise-influencers-and-slams-c-engine-regulations",
-    "pub_date": "2026-12-29T10:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1415413_hires.jpg?width=1200",
-    "score": 21,
-    "score_reasons": [
-      "has image (+4)",
-      "within 18h (+10)",
-      "within 6h (+5)",
-      "good title length (+2)"
-    ]
-  },
-  {
-    "position": 5,
-    "title": "Lewis Hamilton compares Ferrari and Mercedes experiences after two years at Maranello",
-    "link": "https://www.crash.net/f1/news/1112433/1/lewis-hamilton-compares-ferrari-and-mercedes-experiences-after-two-years",
-    "pub_date": "2026-12-28T10:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1435159_hires.jpg?width=1200",
-    "score": -158,
-    "score_reasons": [
-      "top-tier keywords x3 (+36)",
+      "top-tier keywords x1 (+12)",
       "has image (+4)",
       "older than 24h (-100)",
       "good title length (+2)",
@@ -72,14 +45,27 @@
     ]
   },
   {
-    "position": 6,
-    "title": "What Lando Norris has learned to accept after short-lived F1 reign",
-    "link": "https://www.crash.net/f1/news/1112352/1/what-lando-norris-has-learned-accept-after-short-lived-f1-reign",
-    "pub_date": "2026-12-28T09:00:00+00:00",
-    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1459511_hires.jpg?width=1200",
-    "score": -182,
+    "position": 4,
+    "title": "F1 team bosses' top 10 drivers of 2026 vote revealed",
+    "link": "https://www.crash.net/f1/news/1112458/1/f1-team-bosses-top-10-drivers-2026-vote-revealed",
+    "pub_date": "2026-12-29T11:30:48+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1460226_hires.jpg?width=1200",
+    "score": -194,
     "score_reasons": [
-      "top-tier keywords x1 (+12)",
+      "has image (+4)",
+      "older than 24h (-100)",
+      "good title length (+2)",
+      "previously used URL (-100)"
+    ]
+  },
+  {
+    "position": 5,
+    "title": "Ex-F1 driver assesses rise of influencers and slams ‘c***’ engine regulations",
+    "link": "https://www.crash.net/f1/news/1112436/1/ex-f1-driver-assesses-rise-influencers-and-slams-c-engine-regulations",
+    "pub_date": "2026-12-29T10:00:00+00:00",
+    "image_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1415413_hires.jpg?width=1200",
+    "score": -194,
+    "score_reasons": [
       "has image (+4)",
       "older than 24h (-100)",
       "good title length (+2)",

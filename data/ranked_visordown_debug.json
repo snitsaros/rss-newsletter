@@ -1,19 +1,6 @@
 [
   {
     "position": 1,
-    "title": "Maria Costello shares incredible training footage following Isle of Man TT accident",
-    "link": "https://www.visordown.com/news/maria-costello-shares-incredible-training-footage-following-isle-man-tt-accident",
-    "pub_date": "2026-12-30T12:01:46+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-30t120928.693.png?width=1200",
-    "score": 16,
-    "score_reasons": [
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)"
-    ]
-  },
-  {
-    "position": 2,
     "title": "Harley-Davidson bids $27.5m for LiveWire assets while Dust Moto hangs in the balance",
     "link": "https://www.visordown.com/news/harley-davidson-bids-275m-livewire-assets-while-dust-moto-hangs-balance",
     "pub_date": "2026-12-29T15:11:02+00:00",
@@ -28,7 +15,7 @@
     ]
   },
   {
-    "position": 3,
+    "position": 2,
     "title": "One officer discharged while other remains in hospital after police motorcycle crash on M40",
     "link": "https://www.visordown.com/news/one-officer-discharged-while-other-remains-hospital-after-police-motorcycle-crash-m40",
     "pub_date": "2026-12-30T09:14:06+00:00",
@@ -43,39 +30,25 @@
     ]
   },
   {
+    "position": 3,
+    "title": "Maria Costello shares incredible training footage following Isle of Man TT accident",
+    "link": "https://www.visordown.com/news/maria-costello-shares-incredible-training-footage-following-isle-man-tt-accident",
+    "pub_date": "2026-12-30T12:01:46+00:00",
+    "image_url": "https://www.visordown.com/sites/default/files/2026-12/site-image-resize-2026-12-30t120928.693.png?width=1200",
+    "score": -84,
+    "score_reasons": [
+      "has image (+4)",
+      "within 72h (+10)",
+      "good title length (+2)",
+      "previously used URL (-100)"
+    ]
+  },
+  {
     "position": 4,
     "title": "Jailed bikers Lindsay and Craig Foreman pen open letter pleading for help",
     "link": "https://www.visordown.com/news/jailed-bikers-lindsay-and-craig-foreman-pen-open-letter-pleading-help",
     "pub_date": "2026-12-30T10:50:13+00:00",
     "image_url": "https://www.visordown.com/sites/default/files/2025-10/lindsay-and-craig-foreman-copy.jpg?width=1200",
-    "score": -84,
-    "score_reasons": [
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 5,
-    "title": "How a Visordown feature helped to launch Christian Iddon’s racing career",
-    "link": "https://www.visordown.com/features/how-visordown-feature-helped-launch-christian-iddons-racing-career",
-    "pub_date": "2026-12-29T08:10:51+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/article-images/gallerymain/2/22427.jpg?width=1200",
-    "score": -84,
-    "score_reasons": [
-      "has image (+4)",
-      "within 72h (+10)",
-      "good title length (+2)",
-      "previously used URL (-100)"
-    ]
-  },
-  {
-    "position": 6,
-    "title": "UK fuel prices: Campaign group proposes alternative to switching to electric vehicles",
-    "link": "https://www.visordown.com/news/uk-fuel-prices-campaign-group-proposes-alternative-switching-electric-vehicles",
-    "pub_date": "2026-12-29T07:10:26+00:00",
-    "image_url": "https://www.visordown.com/sites/default/files/2019_Speed_Twin_MONZA_FUEL_CAP.jpg?width=1200",
     "score": -84,
     "score_reasons": [
       "has image (+4)",

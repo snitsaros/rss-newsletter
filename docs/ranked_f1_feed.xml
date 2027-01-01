@@ -7,8 +7,18 @@
     <language>en-gb</language>
     <atom:link rel="self" href="https://snitsaros.github.io/rss-newsletter/ranked_f1_feed.xml" />
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 31 Dec 2026 12:17:09 +0000</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 09:25:46 +0000</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:46:26 +0000</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 +0000</pubDate>
+    <item>
+      <title>What’s new in F1 2027? Every rule change explained</title>
+      <link>https://www.crash.net/f1/news/1112347/1/whats-new-f1-2027-every-rule-change-explained</link>
+      <description>Everything you need to know about the changes for the upcoming 2027 Formula 1 season.</description>
+      <category>F1</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/xpb_1460349_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/f1/news/1112347/1/whats-new-f1-2027-every-rule-change-explained</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/f1">Crash.net</source>
+    </item>
     <item>
       <title>Lando Norris recognised in King’s New Year Honours list</title>
       <link>https://www.crash.net/f1/news/1112460/1/lando-norris-recognised-kings-new-year-honours-list</link>
@@ -27,26 +37,6 @@
       <enclosure url="https://www.crash.net/sites/default/files/2026-11/xpb_1451025_hires.jpg?width=1200" type="image/jpeg" />
       <guid isPermaLink="true">https://www.crash.net/f1/news/1112326/1/lewis-hamilton-reveals-lifestyle-fix-made-him-two-and-half-years-younger</guid>
       <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/f1">Crash.net</source>
-    </item>
-    <item>
-      <title>Kimi Antonelli hopes for “super cool” multi-driver F1 2027 title fight</title>
-      <link>https://www.crash.net/f1/news/1112355/1/kimi-antonelli-hopes-super-cool-multi-driver-f1-2027-title-fight</link>
-      <description>Kimi Antonelli would welcome a multi-driver F1 title fight in 2027.</description>
-      <category>F1</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-10/xpb_1447915_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/f1/news/1112355/1/kimi-antonelli-hopes-super-cool-multi-driver-f1-2027-title-fight</guid>
-      <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.crash.net/rss/f1">Crash.net</source>
-    </item>
-    <item>
-      <title>Arvid Lindblad reveals biggest lessons from rookie F1 season</title>
-      <link>https://www.crash.net/f1/news/1112438/1/arvid-lindblad-reveals-biggest-lessons-rookie-f1-season</link>
-      <description>Arvid Lindblad has reflected on the challenges of his maiden F1 season and identified the areas he needs to improve heading into his second year</description>
-      <category>F1</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-12/xpb_1460075_hires.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/f1/news/1112438/1/arvid-lindblad-reveals-biggest-lessons-rookie-f1-season</guid>
-      <pubDate>Wed, 30 Dec 2026 10:00:00 +0000</pubDate>
       <source url="https://www.crash.net/rss/f1">Crash.net</source>
     </item>
   </channel>

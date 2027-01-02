@@ -7,8 +7,38 @@
     <language>en-gb</language>
     <atom:link rel="self" href="https://snitsaros.github.io/rss-newsletter/ranked_motogp_feed.xml" />
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 01 Jan 2027 12:46:26 +0000</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 10:00:00 +0000</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:27:37 +0000</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 09:23:19 +0000</pubDate>
+    <item>
+      <title>Date revealed for Fabio Quartararo’s first appearance in Honda MotoGP colours</title>
+      <link>https://www.crash.net/motogp/news/1112463/1/date-revealed-fabio-quartararos-first-appearance-honda-motogp-colours</link>
+      <description>Both Honda MotoGP teams have revealed the date for their respective team launches ahead of the 2027 season.</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1369734_hires_1600x900.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112463/1/date-revealed-fabio-quartararos-first-appearance-honda-motogp-colours</guid>
+      <pubDate>Sat, 02 Jan 2027 09:23:19 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
+    <item>
+      <title>Pol Espargaro reveals BPM figures for 850cc vs 1000cc MotoGP: “The difference is massive”</title>
+      <link>https://www.crash.net/motogp/news/1112373/1/pol-espargaro-reveals-bpm-figures-850cc-vs-1000cc-motogp-difference-massive</link>
+      <description>KTM test rider Pol Espargaro reveals how much his heart rate changes when riding the new-generation 850cc MotoGP machines.</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1363338_hires_1600x900.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112373/1/pol-espargaro-reveals-bpm-figures-850cc-vs-1000cc-motogp-difference-massive</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
+    <item>
+      <title>Honda issues statement on “unacceptable” Diogo Moreira drink-driving incident</title>
+      <link>https://www.crash.net/motogp/news/1112462/1/honda-issues-statement-unacceptable-diogo-moreira-drink-driving-incident</link>
+      <description>HRC has issued a statement on Moreira’s incident in Spain</description>
+      <category>MotoGP</category>
+      <enclosure url="https://www.crash.net/sites/default/files/2026-11/gng_1362721_hires.jpg?width=1200" type="image/jpeg" />
+      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112462/1/honda-issues-statement-unacceptable-diogo-moreira-drink-driving-incident</guid>
+      <pubDate>Fri, 01 Jan 2027 20:56:48 +0000</pubDate>
+      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
+    </item>
     <item>
       <title>Marc Marquez details “extremely difficult” Valentino Rossi trait he learned from</title>
       <link>https://www.crash.net/motogp/news/1112398/1/marc-marquez-details-extremely-difficult-valentino-rossi-trait-he-learned</link>
@@ -27,16 +57,6 @@
       <enclosure url="https://www.crash.net/sites/default/files/2026-12/enea-bastianini_1600x900.jpg?width=1200" type="image/jpeg" />
       <guid isPermaLink="true">https://www.crash.net/motogp/news/1112461/1/aprilia-motogp-team-confirms-reveal-date-new-look-2027-line</guid>
       <pubDate>Fri, 01 Jan 2027 09:23:34 +0000</pubDate>
-      <source url="https://www.crash.net/rss/motogp">Crash.net</source>
-    </item>
-    <item>
-      <title>2026 MotoGP race-winning margins: The closest finishes and biggest victories</title>
-      <link>https://www.crash.net/motogp/news/1112372/1/2026-motogp-race-winning-margins-closest-finishes-and-biggest-victories</link>
-      <description>Alex Marquez claimed the closest MotoGP victory of 2026, while Marco Bezzecchi recorded the biggest winning margin of the season.</description>
-      <category>MotoGP</category>
-      <enclosure url="https://www.crash.net/sites/default/files/2026-12/gng_1315043_hires_1600x900.jpg?width=1200" type="image/jpeg" />
-      <guid isPermaLink="true">https://www.crash.net/motogp/news/1112372/1/2026-motogp-race-winning-margins-closest-finishes-and-biggest-victories</guid>
-      <pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
       <source url="https://www.crash.net/rss/motogp">Crash.net</source>
     </item>
   </channel>
